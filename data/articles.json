@@ -41,8 +41,8 @@
       "summary": "",
       "published": 1782284400,
       "collected": 1793716005,
-      "regions": "[\"HH\",\"NI\"]",
-      "reason": "Regionale Begriffe in Titel oder Feedtext: HH, NI",
+      "regions": "[\"NI\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: NI",
       "manual": 0,
       "review": "{}",
       "excluded": 0,
@@ -76,7 +76,7 @@
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -146,6 +146,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "088c76fc7d224d3538cc24015fc178c98be9729ef6abb507dc91eb349386a0d8",
+      "title": "Gespräche zwischen Bund und Ländern stocken – Digitalisierung der Schulen pausiert",
+      "url": "https://www.news4teachers.de/2024/08/verhandlungen-zwischen-bund-und-laendern-stocken-digitalisierung-der-schulen-pausiert/",
+      "source": "News4teachers",
+      "summary": "BERLIN. Etliche Milliarden Euro sind in den vergangenen Jahren in die Digitalisierung in Schulen geflossen. Jetzt stockt die Förderung - und mit ihr die",
+      "published": 1724254928,
+      "collected": 1796617498,
+      "regions": "[\"BE\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BE",
+      "manual": 0,
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796622162, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"3325ed1bd4a5996536386a099c50fd4b079f34c5ddb3898b6b032c47683d313f\", \"complete_article\": false}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
       "id": "08b231923d17cce81d1908d35a67fde0770c5171c40a5565a59c306215e150c4",
       "title": "GI: Welche Bundesländer kein Pflichtfach Informatik haben",
       "url": "https://www.golem.de/news/gi-welche-bundeslaender-kein-pflichtfach-informatik-haben-2510-201375.html",
@@ -156,7 +172,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796620342}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": ""
@@ -188,7 +204,7 @@
       "regions": "[\"RP\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796618367}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -204,10 +220,26 @@
       "regions": "[\"ST\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: ST",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796621323, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"b9a31601d3be08096ad0badc6ac06d490cd28dcaae7d38735b4b07328efcbbec\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
+    },
+    {
+      "id": "0e9e9b0b4d4d752e6075c69a7da8a3e693dfae39afda74255114c566562dd7d7",
+      "title": "In Deutschland erhalten zu wenige Schülerinnen und Schüler Informatik­unterricht",
+      "url": "https://www.stifterverband.org/pressemitteilungen/2023_10_17_informatik-monitor",
+      "source": "Stifterverband",
+      "summary": "Nur jedes vierte Schulkind der Klassenstufen 5 bis 10 erhält einen verpflichtenden Informatikunterricht. Das zeigt der Informatik-Monitor 2023/24.",
+      "published": 1697526000,
+      "collected": 1796617484,
+      "regions": "[\"DE\"]",
+      "reason": "Überregionaler Deutschland-Bezug",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": "description"
     },
     {
       "id": "10ee09389183b44440e5ef4324eb80a7099d1da2a5e727c4c89f5f2a740505c9",
@@ -252,7 +284,7 @@
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622162}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -268,10 +300,26 @@
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619432}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
+    },
+    {
+      "id": "152eccb41c8ea8ce9b473dd775c5d91a412f97d80633e4fe457b24db09b9d413",
+      "title": "Schule: Informatik soll Pflichtfach in der Mittelstufe werden – und anderes wegfallen",
+      "url": "https://www.welt.de/regionales/hamburg/article247922806/Schule-Informatik-soll-Pflichtfach-in-der-Mittelstufe-werden-und-anderes-wegfallen.html",
+      "source": "WELT",
+      "summary": "Wer digitale Techniken nicht versteht, droht in der digitalen Welt abgehängt zu werden, ist Hamburgs Schulsenator Rabe überzeugt. Er will deshalb nun Informatik in der Mittelstufe der Stadtteilschulen und Gymnasien zum Pflichtfach machen. Prompt gibt es Gegenwind.",
+      "published": 1697612400,
+      "collected": 1796617485,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
     },
     {
       "id": "158a31e1889be19b8d9bbfb1487c3a011c612093f6547a30bd2d38280965f42f",
@@ -288,6 +336,22 @@
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": "og:description"
+    },
+    {
+      "id": "15b41bc86bb5201ca75277c5960d31503119970ef344dee79c294f9bfc560e96",
+      "title": "Celler Schulen planen für Pflichtfach Informatik",
+      "url": "https://www.cz.de/lokales/celle-lk/celle/celler-schulen-planen-fuer-pflichtfach-informatik-EB5F5C2EF4EDDA37547E53E7FA.html",
+      "source": "Cellesche Zeitung",
+      "summary": "",
+      "published": 1713488727,
+      "collected": 1796617482,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622162}",
+      "excluded": 0,
+      "match_evidence": "source_text",
+      "summary_source": ""
     },
     {
       "id": "1961c9f04379ecc8363d2f5ebbc704b81cae418d174888da1b8582df12dae167",
@@ -354,6 +418,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "1d47ae3fdc976c662eead4a6f61313a41568062c8382c6a50dd6972fa531593d",
+      "title": "Weiterbildung . Informatik : Bildungsserver Rheinland-Pfalz",
+      "url": "https://bildung.rlp.de/informatik/fortbildung-und-beratung/weiterbildung",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1708367975,
+      "collected": 1796617483,
+      "regions": "[\"RP\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "1ea0a1e0e3f4730a46ddf9f6a08022520f9d29b71e4c2606cadc0dd4e87940dd",
       "title": "Informatik-Unterricht in Hamburg: Für Mädchen nicht so toll",
       "url": "https://taz.de/Informatik-Unterricht-in-Hamburg/!6113419/",
@@ -380,7 +460,7 @@
       "regions": "[\"RP\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619512}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": "og:description"
@@ -396,7 +476,23 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796620342}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": ""
+    },
+    {
+      "id": "20b15fc7ea20b051f03517048bdec320d92578a954329d705b7fac7e87935738",
+      "title": "Angebote für Schülerinnen und Schüler",
+      "url": "https://bildung.rlp.de/informatik/projekte-und-themen/informatik-wettbewerbe/angebote-fuer-schueler",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1761180123,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796619973, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"ea0d38ac92a669f2c97603e2df1cbeb34e5a82eed789fa8fc44204381d92a021\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -444,7 +540,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796620342}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -476,7 +572,7 @@
       "regions": "[\"BW\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: BW",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796620682, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"91bf67640d98697377856dc93d7f15dcf1379e3e3a3d47604ad3b7a396d1d00a\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -492,9 +588,25 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "27dd99ae64da3c1a5f9b0285504755126f01bafc199b4d1a37f8d57d0e7a3026",
+      "title": "Informatik wird Pflichtfach, fast überall – aber: Wer soll’s unterrichten?",
+      "url": "https://www.news4teachers.de/2025/10/informatik-wird-pflichtfach-fast-ueberall-nur-noch-drei-bundeslaender-ohne-plaene/",
+      "source": "News4teachers",
+      "summary": "BERLIN. Immer mehr Schülerinnen und Schüler in Deutschland lernen künftig verpflichtend Informatik. Das zeigt der neue Informatik-Monitor 2025/26, den die",
+      "published": 1761030000,
+      "collected": 1796617485,
+      "regions": "[\"DE\"]",
+      "reason": "Der Artikel wertet den bundesweiten Informatik-Monitor aus und diskutiert Lehrkräftemangel, Unterrichtsumfang und Oberstufenregeln insgesamt. Einzelne Länder sind Vergleichsbeispiele; BERLIN ist die Ortszeile.",
+      "manual": 0,
+      "review": "{\"status\": \"verified\", \"checked_at\": 1793714808, \"method\": \"fulltext_review\", \"text_sha256\": \"6306817bcd009118df005bb0c2c2dabeb87e155d94df5241dbb68d76acc141dd\", \"complete_article\": true}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -511,6 +623,22 @@
       "review": "{\"status\": \"region_verified\", \"checked_at\": 1793786471, \"method\": \"regional_review\", \"text_sha256\": \"6430aef4755082e6bc1d1402a3a5e595a31396077ea980d36ae6f4845498f4d5\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "28304d1294ffeda9a4c5a9dcf407765a37b768a1746904662275b5e4c9c59d74",
+      "title": "Programmieren soll Allgemeinbildung werden – Baden-Württemberg verankert Informatik als Pflichtfach",
+      "url": "https://www.news4teachers.de/2015/12/programmieren-soll-allgemeinbildung-werden-baden-wuerttemberg-verankert-informatik-als-pflichtfach/",
+      "source": "News4teachers",
+      "summary": "STUTTGART. Baden-Württembergs Kultusminister Andreas Stoch (SPD) verankert Informatik als Pflichtfach in der siebten Klasse. Das jetzt vorgestellte",
+      "published": 1450471361,
+      "collected": 1796617498,
+      "regions": "[\"BW\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BW",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -620,7 +748,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1793714808}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796619866, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"62bfef8bda56ce328cdd3233a542540dab28cf3dfc7e45442ea28adef737ab6f\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": ""
@@ -754,6 +882,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "33cd621b81151c203e6dd72251c659adf6508c7e39c4f9911a7bb3865d6b94ad",
+      "title": "Ihre Regionalen Fachberater Informatik",
+      "url": "https://bildung.rlp.de/fileadmin/user_upload/informatik.bildung.rlp.de/Rundschreiben/RundschreibenRFB202502Inf_web.pdf",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1740556800,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796621541}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "3458c22c400158f29b55f774618a23e216af9fcfe339a6f0b82b2552d62c419f",
       "title": "Informatikunterricht in der digitalen Welt . Informatik",
       "url": "https://bildung.rlp.de/informatik/projekte-und-themen/unterricht/bildung-in-der-digitalen-welt",
@@ -828,7 +972,7 @@
       "regions": "[\"BW\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: BW",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796621719, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"8f212ae16ddc0b786256ffc9cb2f4bc64ea9b4923afb0800232cd1cc01ae7272\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -844,7 +988,7 @@
       "regions": "[\"RP\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1793714808}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796618710, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"6ccd6e4e48dbdb80d2b517ecb54483428d9ac2ad901434710efafda28b3ec86d\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "legacy_text",
       "summary_source": "og:description"
@@ -860,7 +1004,23 @@
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "3904c7b3761c2288fb983a147dd2e3d21d93561a80ea23cfe3506a5a61270173",
+      "title": "Prüfungen und Bewährung",
+      "url": "https://bildung.rlp.de/informatik/fortbildung-und-beratung/weiterbildung/pruefungen-und-rechtliches",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1708362250,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -908,7 +1068,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -946,6 +1106,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "3ccf46dc6763b645777d9b6f3dcb1d58ad7e0d55d5581bcfcfbd9141bc67f3c4",
+      "title": "Experten kritisieren: Deutschland erzieht digitale Analphabeten",
+      "url": "https://www.news4teachers.de/2014/08/experten-kritisieren-deutschland-erzieht-digitale-analphabeten/",
+      "source": "News4teachers",
+      "summary": "POTSDAM. Mit einem Online-Kurs will das Potsdamer Hasso-Plattner-Institut eine Bildungslücke füllen. In vier Wochen sollen Schüler kostenlosen",
+      "published": 1408814898,
+      "collected": 1796617498,
+      "regions": "[\"BB\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BB",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
       "id": "3d16bb3e09b301208c065f2fa98faafaf8650179d54be88f2dadcc0db8615332",
       "title": "Platz schaffen für das Pflichtfach Informatik – was muss raus?",
       "url": "https://www.heise.de/hintergrund/Pflichtfach-Informatik-Zweite-Fremdsprache-ade-9622293.html",
@@ -956,7 +1132,7 @@
       "regions": "[\"UNK\"]",
       "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": ""
@@ -974,7 +1150,7 @@
       "manual": 0,
       "review": "{\"status\": \"region_verified\", \"checked_at\": 1793786471, \"method\": \"regional_review\", \"text_sha256\": \"8d22d29e8904928fcf38c14a26aeb62364ccff9e85fb8e1297e72a1f976ae282\", \"complete_article\": false}",
       "excluded": 0,
-      "match_evidence": "google_exact_query",
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -988,7 +1164,7 @@
       "regions": "[\"ST\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: ST",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619512}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -1026,6 +1202,22 @@
       "summary_source": ""
     },
     {
+      "id": "3fe7e34aaba319f37b0bb7718be7ac7147c7bd6f7af6269e6086e88d66deca9a",
+      "title": "Warum Informatik als Pflichtfach so wichtig ist – Interview",
+      "url": "https://bildungsklick.de/schule/detail/warum-informatik-als-pflichtfach-so-wichtig-ist-interview-mit-cornelsen-redakteurin-mareike-foerster",
+      "source": "Bildungsklick",
+      "summary": "Ab diesem Schuljahr ist Informatik in Niedersachsen Pflichtfach. Von vielen Seiten wird die Bedeutung dieses Fachs als Kernkompetenz unserer Zukunft betont. Doch warum genau ist Informatik so bedeutend und sollte gerade in der Schule einen wichtigen Platz einnehmen? Cornelsen-Redakteurin Mareike Förster kennt die Antwort.",
+      "published": 1692687600,
+      "collected": 1796617485,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
       "id": "419b7bb4c756ce5f0750f427ac897fd5839c21fe0d96ebaf6518878c15bf235e",
       "title": "Informatik für alle!",
       "url": "https://www.stifterverband.org/medien/informatik-fuer-alle",
@@ -1052,7 +1244,7 @@
       "regions": "[\"RP\",\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: RP, SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1793714808}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796618629, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"0bb619cc47eabf0a9a1f20c8bb38ae6b6452cef664640ecbeb8b3fe08640644a\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": "og:description"
@@ -1072,6 +1264,22 @@
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
+    },
+    {
+      "id": "443051ed105e2d239aab5bcaea3a64a6a125f380fe4b2646e10d4600a81f3553",
+      "title": "Künstliche Intelligenz als Unterrichtsthema",
+      "url": "https://bildung.rlp.de/informatik/projekte-und-themen/ki",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1740597850,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
     },
     {
       "id": "457f3f6c315f6cab0659dc0d738b0ae17088547e18cf98d496ad2848ed6b95b5",
@@ -1132,7 +1340,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"needs_review\", \"checked_at\": 1795772138, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v1\", \"text_sha256\": \"81008e9f354261ba849974cef5be3dc8a7c8a0595c37babfcae7e76be32def29\", \"complete_article\": false}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796618367, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"81008e9f354261ba849974cef5be3dc8a7c8a0595c37babfcae7e76be32def29\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -1164,7 +1372,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -1180,7 +1388,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"needs_review\", \"checked_at\": 1795771830, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v1\", \"text_sha256\": \"319fe811e895df9078d6888ad3fe15799dd417ebd6807b55c88dbeccca3b3665\", \"complete_article\": false}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796618185, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"319fe811e895df9078d6888ad3fe15799dd417ebd6807b55c88dbeccca3b3665\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -1282,6 +1490,22 @@
       "summary_source": ""
     },
     {
+      "id": "527fd03bba0ac39676f2ac837c6ae02ced7caedc19329ad9f14c42fe95f58fee",
+      "title": "Pflichtfach Informatik . Informatik : Bildungsserver Rheinland-Pfalz",
+      "url": "https://bildung.rlp.de/informatik/projekte-und-themen/unterricht/pflichtfach",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1737502939,
+      "collected": 1796617483,
+      "regions": "[\"RP\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_text",
+      "summary_source": ""
+    },
+    {
       "id": "52d033beb0cf3f47f496f418cfc29b9d8868b577113a43ab5451b42a313b9d98",
       "title": "Schulfach \"Informatik und Medienbildung\": Was es aus Sicht eines Experten unbedingt braucht",
       "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/neues-schulfach-informatik-medienbildung-interview-erziehungswissenschaftler-thomas-knaus-100.html",
@@ -1302,23 +1526,23 @@
       "title": "Lehrermangel: Das will Bildungsministerin Karin Prien dagegen tun",
       "url": "https://www.abendblatt.de/region/stormarn/ahrensburg/article237722871/Lehrermangel-Das-will-Bildungsministerin-Prien-dagegen-tun.html",
       "source": "Hamburger Abendblatt",
-      "summary": "",
+      "summary": "Karin Prien (CDU) stellt sich in Bargteheide den Fragen von Schülern, Eltern und Lehrern. Wie sie den Beruf attraktiver machen will.",
       "published": 1676966400,
       "collected": 1795771120,
       "regions": "[\"HH\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: HH",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
-      "summary_source": ""
+      "summary_source": "og:description"
     },
     {
       "id": "534b062aa4590adc5caa8e1d69a3877e4e6d1b0d8a553004059704fd5a97d498",
       "title": "Sachsen-Anhalt bei Informatik in der Oberstufe im Mittelfeld",
       "url": "https://www.mz.de/leben/familie/sachsen-anhalt-bei-informatik-in-der-oberstufe-im-mittelfeld-4135381",
       "source": "Mitteldeutsche Zeitung",
-      "summary": "",
+      "summary": "Über 40 Prozent der sächsischen Oberstufenschüler wählen Informatik – bundesweit sind es nur 16 Prozent. Sachsen-Anhalt liegt knapp unter dem Bundesschnitt.",
       "published": 1761030000,
       "collected": 1795771117,
       "regions": "[\"ST\"]",
@@ -1327,6 +1551,22 @@
       "review": "{}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "53505c5038c20c174737e10b503f033b931f4cf8827d09ea9fe216153e3a5e5a",
+      "title": "Schule: Informatik soll Pflichtfach werden – fordern Bildungsexperten",
+      "url": "https://www.rnd.de/politik/schule-informatik-soll-pflichtfach-werden-fordern-bildungsexperten-WBH2GHTZZWUGIFABPRYUCATLHE.html",
+      "source": "RND.de",
+      "summary": "",
+      "published": 1663570800,
+      "collected": 1796617485,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": ""
     },
     {
@@ -1340,7 +1580,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -1420,7 +1660,23 @@
       "regions": "[\"NI\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: NI",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "57bcfbf71e43655bd7f5f9f959708588e7bc596ce08bed81219bb7a45d9c0016",
+      "title": "Portalsuche",
+      "url": "https://www.saarland.de/SiteGlobals/Forms/Suche/DE/Servicesuche_Formular?nn=69051a7467d68e137603116b&templateQueryString=ministerien&callerId=69051a7467d68e137603116b&context=portal&cl2Taxonomies_ThemenTaxonomy_fq=bildung/schule%20digitalisierung&cl2Taxonomies_HerausgeberTaxonomy_fq=regierung-und-ministerien/ministerium-fuer-wirtschaft-innovation-digitales-und-energie%20weitere-vertretungen-behoerden-betriebe-und-einrichtungen/landesdenkmalamt%20nachgeordnete-behoerden-im-bereich-der-justiz/amtsgericht-homburg%20regierung-und-ministerien/ministerium-fuer-umwelt-klima-mobilitaet-agrar-und-verbraucherschutz%20regierung-und-ministerien/ministerium-der-justiz%20nachgeordnete-behoerden-im-bereich-der-justiz/amtsgericht-saarbruecken%20regierung-und-ministerien/ministerium-fuer-inneres-bauen-und-sport%20weitere-vertretungen-behoerden-betriebe-und-einrichtungen/vertretung-des-saarlandes-beim-bund-in-berlin%20nachgeordnete-behoerden-im-bereich-der-justiz/saarlaendisches-oberlandesgericht%20nachgeordnete-behoerden-im-bereich-der-justiz/oberverwaltungsgericht-des-saarlandes%20weitere-vertretungen-behoerden-betriebe-und-einrichtungen/landesamt-fuer-umwelt--und-arbeitsschutz%20weitere-vertretungen-behoerden-betriebe-und-einrichtungen/landesarchiv%20regierung-und-ministerien/ministerium-fuer-arbeit-soziales-frauen-und-gesundheit%20regierung-und-ministerien/ministerium-fuer-soziales-gesundheit-frauen-und-familie",
+      "source": "saarland.de",
+      "summary": "",
+      "published": 1796285161,
+      "collected": 1796617484,
+      "regions": "[\"SL\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796617740}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -1439,6 +1695,22 @@
       "review": "{}",
       "excluded": 0,
       "match_evidence": "source_text",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "5acb9bfe4db107981759555d2ec992e9fdbfb1c30aba383e9d87e1e29edc839c",
+      "title": "GEW: Arbeit an digital schlecht ausgestatteten Schulen ist für Lehrkräfte stressiger",
+      "url": "https://www.news4teachers.de/2025/01/gew-arbeit-an-digital-schlecht-ausgestatteten-schulen-ist-fuer-lehrkraefte-stressiger/",
+      "source": "News4teachers",
+      "summary": "HAMBURG. Schlechte Technik und unzureichender IT-Support stressen Lehrerinnen und Lehrer: Arbeitsbedingungen an Schulen mit «geringerer digitaler Reife»",
+      "published": 1737477285,
+      "collected": 1796617498,
+      "regions": "[\"HH\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: HH",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -1468,7 +1740,7 @@
       "regions": "[\"UNK\"]",
       "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -1500,9 +1772,41 @@
       "regions": "[\"HH\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: HH",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1793714808}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796620299, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"d73250b5c6aa5b66282fdb37263732b4f55615ed952f47a06fc6ef91cd55f85d\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "60161ce4b686cd6c3ec21255525b100548a6b6bf03f8bfdcc82460e60c691e97",
+      "title": "Informatik als Pflichtfach: Lehrkräftemangel in Rheinland-Pfalz bleibt Herausforderung",
+      "url": "https://www.nr-kurier.de/artikel/159474-informatik-als-pflichtfach--lehrkraeftemangel-in-rheinland-pfalz-bleibt-herausforderung",
+      "source": "NR-Kurier",
+      "summary": "Trotz eines leichten Anstiegs der Informatik-Lehrkräfte in den letzten Jahren bleibt die Versorgung mit Fachlehrern in Rheinland-Pfalz unzureichend. Die Einführung von Informatik als Pflichtfach an Schulen stellt das Bildungssystem vor Herausforderungen.",
+      "published": 1754290800,
+      "collected": 1796617485,
+      "regions": "[\"RP\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "62cc1162b66133679178b918055cd066a0afc90f89d660459cf3149884978c31",
+      "title": "Spielerisch Programmieren lernen: Turinglab bietet interaktive kostenlose Kurse",
+      "url": "https://www.news4teachers.de/2023/12/spielerisch-programmieren-lernen-turinglab-bietet-interaktive-kostenlose-kurse/",
+      "source": "News4teachers",
+      "summary": "Die Plattform Turinglab, die von Amazon Future Engineer unterstützt wird, ermöglicht Schülerinnen und Schülern einen spielerischen und interaktiven",
+      "published": 1701416356,
+      "collected": 1796617498,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -1516,7 +1820,7 @@
       "regions": "[\"RP\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796620544}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -1532,7 +1836,7 @@
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622162}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -1554,6 +1858,22 @@
       "summary_source": ""
     },
     {
+      "id": "64d9ba6a774adfe15587c55ec193cafebfbd6baedc8f5783872e55d208178072",
+      "title": "Mehrheit der Lehrer will Informatik als Pflichtfach",
+      "url": "https://www.oldenburger-onlinezeitung.de/nachrichten/mehrheit-der-lehrer-will-informatik-als-pflichtfach-139511.html",
+      "source": "Oldenburger Online Zeitung",
+      "summary": "Die überwiegende Mehrheit der Lehrer in Deutschland spricht sich für Informatik als Pflichtfach ab der fünften Klasse aus. In einer am Dienstag veröffentlichten Erhebung des IT-Branchenverbandes Bitkom gaben dies 81 Prozent der Befragten an. 78 Prozent der Befragten sind überdies der Meinung, dass digitale Kompetenzen insgesamt genauso selbstverständlich unterrichtet werden sollten wie Rechnen und Schreiben. […]",
+      "published": 1729580400,
+      "collected": 1796617485,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796622049, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"857b884592f093de4a0b925690d86bfab7cc997cc48983f11339eb7798847d9a\", \"complete_article\": false}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
       "id": "64f4e288db979e5aecd0eb5755c61f4e21987ff3a709c4dc7bd4590be92808fd",
       "title": "\"Dramatisch\": Lehrermangel zum Schulstart in Hamburg – diese Fächer sind betroffen",
       "url": "https://hamburg.t-online.de/region/hamburg/id_100892186/hamburg-620-neue-lehrer-starten-hier-fehlen-dennoch-besonders-viele.html",
@@ -1564,7 +1884,23 @@
       "regions": "[\"HH\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: HH",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796620544, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"2f4e25cdb89237f295b7e66989ef129558db3e9fd9e3f462871421a00d2f2698\", \"complete_article\": false}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "68d5b10d1e7cdbb9635165030e66836c34bce612b1c5223baeb7c9e5cc3a751c",
+      "title": "Lehrerverbände wettern gegen Bildungsministerin Streichert-Clivot",
+      "url": "https://www.saarbruecker-zeitung.de/saarland/landespolitik/lehrerverbaende-wettern-gegen-bildungsministerin-streichert-clivot_aid-89777525",
+      "source": "Saarbrücker Zeitung",
+      "summary": "Auch eine Woche nach ihren Interview-Äußerungen zur Situation an saarländischen Schulen und der Referendarausbildung reißt die Kritik an Bildungsministerin Christine Streichert-Clivot (SPD) nicht ab.",
+      "published": 1683270000,
+      "collected": 1796617489,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -1602,6 +1938,22 @@
       "summary_source": ""
     },
     {
+      "id": "6b1f93a8b0f969181c9e6e37331c24887f9680c95353711d7ab9ce34dd08be9a",
+      "title": "Unterrichtsorganisation",
+      "url": "https://bildung.rlp.de/informatik/projekte-und-themen/ips/unterrichtsorganisation",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1708359255,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "6b2829722ba2dc1c3bd5320c000a3fd7dd27220c723ffdbe327665a9bbbee5da",
       "title": "Positionspapier: Digitalkompetenz-Offensive",
       "url": "https://www.bitkom.org/sites/main/files/2026-07/bitkom-positionspapier-digitalkompetenz-offensive-fuer-deutschland.pdf",
@@ -1628,7 +1980,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": ""
@@ -1644,9 +1996,41 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619685}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "6c325ae88779866946f266150e7a04af4ba03af5a70807bf2278c70fa868aa90",
+      "title": "Unterrichtserlaubnis",
+      "url": "https://bildung.rlp.de/informatik/fortbildung-und-beratung/weiterbildung/unterrichtserlaubnis",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1708404371,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "6d9d8b6d4d62119f77afe0b336aa6aac8def403605a7db607b1cfab7720510c9",
+      "title": "Vorbereitung auf die digitale Welt: Westerwald-Gymnasium Altenkirchen führt als Pilotschule Informatik als Pflichtfach ein",
+      "url": "https://www.siegener-zeitung.de/lokales/altenkirchen/vorbereitung-auf-die-digitale-welt-westerwald-gymnasium-altenkirchen-fuehrt-als-pilotschule-3AMSDPE3W5HJRBMZR55KSBGX4E.html",
+      "source": "Siegener Zeitung",
+      "summary": "",
+      "published": 1756876335,
+      "collected": 1796617485,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796620342}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": ""
     },
     {
@@ -1708,9 +2092,57 @@
       "regions": "[\"HE\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: HE",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "source_text",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "751fbcaa3a9e7b8d2733edf9ebd3d253f8ac4d1ea8ea3f8ceb51b92ff05175bc",
+      "title": "Gymnasial-Direktoren fordern Informatik als neues Pflichtfach – GEW ist skeptisch",
+      "url": "https://www.news4teachers.de/2019/03/gymnasial-direktoren-fordern-allgemeine-informatik-als-neues-pflichtschulfach-gew-ist-skeptisch/",
+      "source": "News4teachers",
+      "summary": "GOSLAR. Die Herausforderungen der digitalen Welt werden immer größer – auch für Kinder und Jugendliche. Ein neues Pflichtschulfach könnte Abhilfe",
+      "published": 1551782487,
+      "collected": 1796617498,
+      "regions": "[\"NI\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: NI",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "7954d6d48b6067ac365425599e19fc3afd9baeecb2e8df50ab60955d1976afa7",
+      "title": "Erprobungsphase: Rund 50 Schulen starten vorzeitig mit Informatik als Pflichtfach",
+      "url": "https://www.news4teachers.de/2022/05/rund-50-schulen-starten-vorzeitig-mit-informatik-als-pflichtfach/",
+      "source": "News4teachers",
+      "summary": "HANNOVER. Der Umgang mit Computern, Daten und automatisierten Prozessen soll ein fester Bestandteil des Schulunterrichts werden. An den ersten Schulen in",
+      "published": 1651989640,
+      "collected": 1796617498,
+      "regions": "[\"NI\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: NI",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "7967b4720ff203ebe41808fc1c3c2ec7bd041319bd8a2c69022712592609dbb6",
+      "title": "Informatik-Monitor: Drei Bundesländer in Deutschland testen, ob Informatik Pflichtfach werden kann",
+      "url": "https://www.notebookcheck.com/Informatik-Monitor-Drei-Bundeslaender-in-Deutschland-testen-ob-Informatik-Pflichtfach-werden-kann.760759.0.html",
+      "source": "Notebookcheck",
+      "summary": "Der Computer ist aus dem Alltag kaum noch wegzudenken. In Deutschland haben nun zwei weitere Bundesländer die Informatik zum Pflichtfach in deutschen Schulen gemacht. Problematisch sind weiter fehlende Lehrkräfte. Vor allem in Bremen ist Informatik kaum möglich.",
+      "published": 1697698800,
+      "collected": 1796617485,
+      "regions": "[\"DE\"]",
+      "reason": "Überregionaler Deutschland-Bezug",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -1724,7 +2156,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796620179}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -1759,6 +2191,22 @@
       "review": "{}",
       "excluded": 0,
       "match_evidence": "source_text",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "7cada4c27c2e4b7edb5ff81372c1be31453c1c7042f7aa73da5f56493732e818",
+      "title": "Lehrermangel: Ministerium will Pensionäre anschreiben, hat aber deren Personalakten nicht mehr",
+      "url": "https://www.news4teachers.de/2023/08/lehrermangel-ministerium-will-pensionaere-anschreiben-hat-aber-personalakten-nicht-mehr/",
+      "source": "News4teachers",
+      "summary": "HANNOVER. Am Donnerstag startet für hunderttausende Schülerinnen und Schüler in Niedersachsen das neue Schuljahr. Das Problem Lehrkräftemangel bleibt",
+      "published": 1692200209,
+      "collected": 1796617498,
+      "regions": "[\"NI\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: NI",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -1868,7 +2316,7 @@
       "regions": "[\"BW\",\"BE\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: BW, BE",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796619206, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"3a5681f488ee4ad774647f44e6e4a1a1426aac1a04c33202472e9eda3e8c12d2\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -1948,7 +2396,7 @@
       "regions": "[\"HE\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: HE",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619685}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -1964,7 +2412,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796621992}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -2012,10 +2460,26 @@
       "regions": "[\"HH\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: HH",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622162}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "8db03f3495ff24a299e7131eb5a260d9d867a619856735b89aa4ae7da66d9cd3",
+      "title": "Das derzeitige Momentum, Informatikunterricht flächendeckend einzuführen, darf nicht verspielt werden.",
+      "url": "https://www.stifterverband.org/pressemitteilungen/2022_09_07_informatikunterricht",
+      "source": "Stifterverband",
+      "summary": "",
+      "published": 1662534000,
+      "collected": 1796617484,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
-      "summary_source": "og:description"
+      "summary_source": ""
     },
     {
       "id": "8e8a878d82d58a21f35d2da87dbcb8e0cd6b280db33a7c0e373e0d4688af61a3",
@@ -2060,7 +2524,7 @@
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"needs_review\", \"checked_at\": 1795771541, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v1\", \"text_sha256\": \"dada73500c32463d7c6e763dfe30454531d8f2180ca31322b475918be00cddce\", \"complete_article\": false}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796617920, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"dada73500c32463d7c6e763dfe30454531d8f2180ca31322b475918be00cddce\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": "og:description"
@@ -2108,7 +2572,7 @@
       "regions": "[\"NW\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: NW",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -2130,20 +2594,36 @@
       "summary_source": "og:description"
     },
     {
-      "id": "96d3995a8d1810efaaa75e1892e7cefd7c1901f6a44b873bd375bc68f74b5a52",
-      "title": "„Social-Media-Sucht“: Warum Informatik an Schulen in RLP immer wichtiger wird",
-      "url": "https://www.merkurist.de/rheinhessen/rheinland-pfalz/social-media-sucht-warum-informatik-an-schulen-in-rlp-immer-wichtiger-wird-art-27164",
-      "source": "Merkurist",
-      "summary": "",
-      "published": 1786431600,
-      "collected": 1795771119,
+      "id": "963b0d66571755104a853320f61452f7167dafc8e9d5ed992fab421494b74d6d",
+      "title": "20. iMedia am 3. Juni 2025 in Ingelheim - Highlights aus dem Programm der Jubiläumsveranstaltung",
+      "url": "https://bildung.rlp.de/newsletter/pl-newsletter/nachrichtendetailseite/20-imedia-am-3-juni-2025-in-ingelheim-highlights-aus-dem-programm-der-jubilaeumsveranstaltung",
+      "source": "Bildungsserver - RLP",
+      "summary": "Dass Wissenschaft und unterhaltsame Formate keineswegs im Widerspruch zueinander stehen, sondern ganz im Gegenteil einander bereichern und das Publikum zu begeistern vermögen, möchte die Eröffnungsveranstaltung unserer 20. iMedia am 3. Juni 2025 im Kultur- und Kongresszentrum kING in Ingelheim von 9:30 bis 11:30 Uhr erlebbar machen. Dazu tragen unsere international gefragte Keynote Speakerin Prof. Dr. Michaela Brohm-Badry mit ihrem Vortrag „Here Comes the Sun“, ein mit interessanten Gästen besetztes Podium sowie unser Live-Science Slam mit drei Wissenschaftlern aus ganz unterschiedlichen Fachdisziplinen bei. Lassen Sie sich überraschen und beteiligen Sie sich aktiv! Weitere Highlights:",
+      "published": 1743663600,
+      "collected": 1796617483,
       "regions": "[\"UNK\"]",
       "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
       "manual": 0,
       "review": "{}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
-      "summary_source": ""
+      "summary_source": "og:description"
+    },
+    {
+      "id": "96d3995a8d1810efaaa75e1892e7cefd7c1901f6a44b873bd375bc68f74b5a52",
+      "title": "„Social-Media-Sucht“: Warum Informatik an Schulen in RLP immer wichtiger wird",
+      "url": "https://www.merkurist.de/rheinhessen/rheinland-pfalz/social-media-sucht-warum-informatik-an-schulen-in-rlp-immer-wichtiger-wird-art-27164",
+      "source": "Merkurist",
+      "summary": "Kostenlose Angebote sollen dabei helfen, auch Medienkompetenz und Datenschutz zu vermitteln.",
+      "published": 1786431600,
+      "collected": 1795771119,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796619512, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"e7e71aaa57067664f9b578ee97d569305a7b589c4694e3385231ae8508e5f016\", \"complete_article\": false}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
     },
     {
       "id": "97725f945517dc0e954daf02cbec09472cc9185a2e2f276787126608a49a7b80",
@@ -2188,9 +2668,25 @@
       "regions": "[\"SN\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SN",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796620179}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "992cb32dd874e99095bd82562034658a299839b00660455d977f965c17265761",
+      "title": "Schleswig-Holstein: Professoren aus Kiel fordern Informatik als Pflichtfach",
+      "url": "https://www.kn-online.de/schleswig-holstein/kieler-professoren-fordern-informatik-als-pflichtfach-FIPQ2BICQYJ5YANAJ45LHPQVEM.html",
+      "source": "Kieler Nachrichten",
+      "summary": "",
+      "published": 1653640903,
+      "collected": 1796617485,
+      "regions": "[\"SH\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: SH",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": ""
     },
     {
@@ -2208,6 +2704,22 @@
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
+    },
+    {
+      "id": "9a4909ad7a4fffcec0261fd0302602a1c5497d7f8a124cb054ad5e1197e31f1f",
+      "title": "Schulsenator: Informatik soll Pflichtfach in der Mittelstufe werden (dafür entfällt dann…)",
+      "url": "https://www.news4teachers.de/2023/10/schulsenator-informatik-soll-pflichtfach-in-der-mittelstufe-werden-dafuer-entfaellt-dann/",
+      "source": "News4teachers",
+      "summary": "HAMBURG. Wer digitale Techniken nicht versteht, droht in der digitalen Welt abgehängt zu werden, ist Hamburgs Schulsenator Rabe überzeugt. Er will deshalb",
+      "published": 1696934847,
+      "collected": 1796617498,
+      "regions": "[\"HH\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: HH",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
     },
     {
       "id": "9c209595fad2ebcd4a440ea1efacb65144d0963c1c0fdd9a85a1accd8c50cd35",
@@ -2302,7 +2814,7 @@
       "manual": 0,
       "review": "{\"status\": \"region_verified\", \"checked_at\": 1793786471, \"method\": \"regional_review\", \"text_sha256\": \"d89d1c935326de81998d505216e15772f2dcd91ae78c98d2fa4ba687edd6cfc2\", \"complete_article\": false}",
       "excluded": 0,
-      "match_evidence": "google_exact_query",
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -2316,7 +2828,23 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "a467f9ff6c699dec51662d435726b7c64681100d7976bd72fd5a5b257d7c43f8",
+      "title": "Informatikunterricht in der digitalen Welt",
+      "url": "https://bildung.rlp.de/informatik/projekte-und-themen/unterricht/bildung-in-der-digitalen-welt",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1709841577,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796622258, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"4ce28c00e57e338abc14ac6bf102dab71e99329ae715161e3d5bf2298006f264\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -2326,16 +2854,16 @@
       "title": "Mathe und Latein am Gymnasium Schäftlarn: Warum diese Klosterschule in Bayern boomt",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/schulbesuch/mathe-und-latein-am-gymnasium-schaeftlarn-warum-diese-klosterschule-in-bayern-boomt-201126670.html",
       "source": "FAZ",
-      "summary": "",
+      "summary": "Im Gymnasium der Benediktinerabtei Schäftlarn trifft Deutschlands innovativster Lateinlehrer auf einen der strengsten Mathelehrer Bayerns. Was ist los im Isartal?",
       "published": 1787209200,
       "collected": 1795771117,
       "regions": "[\"BY\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: BY",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619335}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
-      "summary_source": ""
+      "summary_source": "og:description"
     },
     {
       "id": "a4fcc7e5abe39ec562a4f2a2fcd9ccb60293a7dd0de5fe5a753b00e4448c6056",
@@ -2350,7 +2878,7 @@
       "manual": 0,
       "review": "{\"status\": \"region_verified\", \"checked_at\": 1793786471, \"method\": \"regional_review\", \"text_sha256\": \"216c09038f1f02dd5b2e90f1ddabeaa9ce5f4e811b079cc58549b1de13690cde\", \"complete_article\": false}",
       "excluded": 0,
-      "match_evidence": "google_exact_query",
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -2386,6 +2914,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "a65da51734bb16518c31bbc813ef1fc65c2f7de61e579dfb670e1ccf2d7891c1",
+      "title": "Informatik-Lehrpläne",
+      "url": "https://bildung.rlp.de/informatik/projekte-und-themen/lehrplaene",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1708440057,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "a6c66bee5078448e66a4b8248c726b0781b0cb13f3a5345416f524913535cdb4",
       "title": "Lehrermangel: Piazolo ordnet Mehrarbeit für Grundschullehrer an – BLLV und GEW kündigen „massiven Widerstand“ an",
       "url": "https://www.news4teachers.de/2020/01/wegen-lehrermangel-piazolo-ordnet-mehrarbeit-fuer-grundschullehrer-an-bllv-kuendigt-massiven-widerstand-an/",
@@ -2396,7 +2940,7 @@
       "regions": "[\"BY\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: BY",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": "og:description"
@@ -2412,7 +2956,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796621463, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"4f938c2a92a06bb309c3cca974a97c8321b5a0f97b6ca4daa03061b76fc28a43\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -2428,9 +2972,57 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "a7e1a1280694fb5f96f6bbd61dc01b240b678eb1477a5b5ab80d278f12e614ea",
+      "title": "NMS Altheim: Informatik als Pflichtfach und ein neues Schülerparlament",
+      "url": "https://www.meinbezirk.at/braunau/c-lokales/nms-altheim-informatik-als-pflichtfach-und-ein-neues-schuelerparlament_a2591516",
+      "source": "MeinBezirk.at",
+      "summary": "Die BezirksRundschau Braunau bietet hier einen Gesamtüberblick über alle Schulen im Bezirk Braunau nach der Volksschule. ALTHEIM. Anita Aigner ist seit einem Jahr Direktorin an der Neuen Mittelschule Altheim.",
+      "published": 1525676400,
+      "collected": 1796617485,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "a9204bc9930238d47f71f552fc1d54975e8af2c7efae17312a4c7a28784d6f99",
+      "title": "Informatik als Pflichtfach in der Schule: Gedrängel im Stundenplan",
+      "url": "https://taz.de/Informatik-als-Pflichtfach-in-der-Schule/!5890683/",
+      "source": "taz.de",
+      "summary": "Hamburg plant Informatik als Pflichtfach. Doch weil es noch das „Turbo-Abitur“ hat, müssen andere Fächer Platz machen. Bremen geht einen anderen Weg.",
+      "published": 1668240000,
+      "collected": 1796617485,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "a950b28bad0b3ece31d9b87eb264b7fb2d83bd5294a5379d3c1ed9b86d9d14de",
+      "title": "Pflichtfach Informatik: Der Föderalismus kann – wenn er will",
+      "url": "https://www.jmwiarda.de/blog/2025/10/23/pflichtfach-informatik-der-foederalismus-kann-wenn-er-will",
+      "source": "Der Wiarda-Blog",
+      "summary": "",
+      "published": 1761202800,
+      "collected": 1796617482,
+      "regions": "[\"DE\"]",
+      "reason": "Überregionaler Deutschland-Bezug",
+      "manual": 0,
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796619767, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"62bfef8bda56ce328cdd3233a542540dab28cf3dfc7e45442ea28adef737ab6f\", \"complete_article\": false}",
+      "excluded": 0,
+      "match_evidence": "source_text",
       "summary_source": ""
     },
     {
@@ -2508,7 +3100,7 @@
       "regions": "[\"RP\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1793714808}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796618552, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"528f4327c0fa547727cd2c51c912adaf4d4c42d6823bfdfb8e96974562b8ba72\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": "og:description"
@@ -2524,7 +3116,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796621992}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -2588,7 +3180,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619973}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -2607,6 +3199,22 @@
       "review": "{\"status\": \"region_verified\", \"checked_at\": 1793786471, \"method\": \"regional_review\", \"text_sha256\": \"94b67631a9755326a205df06c4d6fb8dd41ea05966be3be69ddf2b1ca4374b63\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "b44ba7bcd7c8eff3c71e7ea7c596a6fec4535fb0beafcc48b4f9594f11407445",
+      "title": "Gender-Gap: Warum Mädchen mit Informatik-Wettbewerben (zu) wenig am Hut haben",
+      "url": "https://www.news4teachers.de/2022/07/informatik-wettbewerbe-fuer-schueler-allein-unter-jungen/",
+      "source": "News4teachers",
+      "summary": "BERLIN. Zu den über ganze Schülergenerationen hinweg bleibenden Konstanten der Schule gehört der Versuch, das Interesse von Schülerinnen und Schülern an",
+      "published": 1657447419,
+      "collected": 1796617498,
+      "regions": "[\"BE\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BE",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -2636,9 +3244,25 @@
       "regions": "[\"BY\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: BY",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "b5c52750162ba8e890e9a7fa31cbe18ec0503f7f855b7b15dbc3217f5dd38f8c",
+      "title": "Informatik als Pflichtfach",
+      "url": "https://www.1730live.de/2025/07/14/informatik-als-pflichtfach/",
+      "source": "1730live.de",
+      "summary": "Wie funktioniert eigentlich mein Smartphone? Was sind Algorithmen? Wofür kann ich Künstliche Intelligenz einsetzen? Alles Fragen, die in Informatik beantwortet werden. Bislang gehörte Rheinland-Pfalz zu den sieben Bundesländern, in denen Informatik kein reguläres Schulfach war. Das ändert sich ab de",
+      "published": 1752476400,
+      "collected": 1796617485,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796620917, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"f5e6488c83b61f9013f1fe49a6f5dd0af9893a3c1ffeedac92ca702400141008\", \"complete_article\": false}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -2646,16 +3270,16 @@
       "title": "Pflichtfach Informatik startet an 28 Pilotschulen in Rheinland-Pfalz",
       "url": "https://bildungsklick.de/schule/detail/pflichtfach-informatik-pilotschulen-rheinland-pfalz",
       "source": "Bildungsklick",
-      "summary": "",
+      "summary": "Ob im „normalen“ Internet oder auf Sozialen Netzwerken – Kinder und Jugendliche brauchen Medienkompetenz, um sich in einer immer mehr vom Digitalen bestimmten Welt von heute und morgen zurechtzufinden.",
       "published": 1751266800,
       "collected": 1795771115,
       "regions": "[\"RP\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796621145, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"50e9f5962b48b7bd6f6355ba01a61435769c5063e421456d17a03e60583c92af\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "source_text",
-      "summary_source": ""
+      "summary_source": "og:description"
     },
     {
       "id": "bbc16a04270b77f9fc9fbb9e424bbfac495f1abf02a088ec3c2ff6eb163fddc7",
@@ -2828,7 +3452,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -2850,6 +3474,22 @@
       "summary_source": ""
     },
     {
+      "id": "c432cca01ae6b32e6c1f4bf2a89b788133b4582889ea43d87a3240ff3a83c608",
+      "title": "Lehrpläne für IPS . Informatik : Bildungsserver Rheinland-Pfalz",
+      "url": "https://bildung.rlp.de/informatik/projekte-und-themen/ips/lehrplaene-fuer-ips",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1708362056,
+      "collected": 1796617483,
+      "regions": "[\"RP\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "c62c64e8736568e919b6b3d6351310b49a743923e038760686df8b88857ec3dd",
       "title": "Universität Trier startet neue Informatik-Weiterbildung für Lehrkräfte",
       "url": "https://www.wochenspiegellive.de/stadt-trier/artikel/universitaet-trier-startet-neue-informatik-weiterbildung-fuer-lehrkraefte",
@@ -2864,6 +3504,38 @@
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
+    },
+    {
+      "id": "c650c7d33625703bfc50bb4977773bbda3793e4880861f59d53a850acb81f96c",
+      "title": "Projekte und Themen",
+      "url": "https://bildung.rlp.de/informatik/projekte-und-themen",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1708362220,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "c6d49a772a01720fc52d7cb416d70c5891b54408dcd9a358a17c02b2c5ad1b33",
+      "title": "Policy Paper \"Informatikunterricht: Deutschland abgehängt in Europa\"",
+      "url": "https://www.stifterverband.org/pressemitteilungen/2023_01_12_informatikunterricht",
+      "source": "Stifterverband",
+      "summary": "",
+      "published": 1673510400,
+      "collected": 1796617482,
+      "regions": "[\"DE\"]",
+      "reason": "Überregionaler Deutschland-Bezug",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
     },
     {
       "id": "c6f3d3355dfaf6dfc75fbb04fbe61da015adacfc9a69268620c3d6350b84f572",
@@ -2894,7 +3566,55 @@
       "manual": 0,
       "review": "{\"status\": \"region_verified\", \"checked_at\": 1793786471, \"method\": \"regional_review\", \"text_sha256\": \"5c70db5bf6bea8a92304d2d530083008905f42d087d9c2e95dc15eced933a6a6\", \"complete_article\": false}",
       "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "ca6036f03345a4759d6aa456d484d7c5625e51096d77b252161ed4bc06f66175",
+      "title": "Mehr als Computerspiele: Sechstklässler der KGS Bad Bevensen programmieren Mähroboter",
+      "url": "https://www.az-online.de/uelzen/bad-bevensen/mehr-als-computerspiele-wahlpflichtfach-informatik-in-der-kgs-91945319.html",
+      "source": "az-online.de",
+      "summary": "",
+      "published": 1669708800,
+      "collected": 1796617482,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
       "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "ca926c5f0137595f5279119f5adc869857600ff29964b12919b2d33e6e45f9a6",
+      "title": "Informatik statt Französisch – soll Programmieren Pflicht in der Schule werden?",
+      "url": "https://www.news4teachers.de/2015/01/informatik-statt-franzoesisch-soll-programmieren-pflicht-in-der-schule-werden/",
+      "source": "News4teachers",
+      "summary": "BERLIN. Drei Viertel der Schüler (75 Prozent) an weiterführenden Schulen hätten Informatik gerne als Pflichtfach. Das geht aus einer repräsentativen",
+      "published": 1421763431,
+      "collected": 1796617498,
+      "regions": "[\"BE\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BE",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "cd4a0fdafd8b3e2ffd427ac2d705bbf346a763ca0ea26170001f8d249582166b",
+      "title": "Digitale Bildung kann mehr als PDF-Dokumente – PearUp zeigt, wie das aussieht",
+      "url": "https://www.news4teachers.de/2021/11/digitale-bildung-kann-mehr-als-pdf-dokumente-pearup-zeigt-wie-das-aussieht/",
+      "source": "News4teachers",
+      "summary": "Viele digitale Lösungen können vor allem eins: den Distanzunterricht verbessern. Das ist während der Pandemie zwar hilfreich, löst aber das eigentliche",
+      "published": 1638176973,
+      "collected": 1796617498,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -2924,7 +3644,7 @@
       "regions": "[\"HH\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: HH",
       "manual": 0,
-      "review": "{}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796620462, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"1e693bd313d866f2e29cc42535310575abe9a0fcc853cbc24657255c5cb5dce6\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -2950,16 +3670,16 @@
       "title": "Minister Barke stellt Digitalstrategie für das Saarland vor",
       "url": "https://www.wndn.de/minister-barke-stellt-digitalstrategie-fuer-das-saarland-vor/",
       "source": "St. Wendeler Land Nachrichten",
-      "summary": "",
+      "summary": "Das Saarland soll in den kommenden zehn Jahren zu einer der innovativsten Regionen Europas werden. Wirtschafts- und Digitalminister Jürgen Barke hat dazu am 18. August eine ressortübergreifende Digitalstrategie vorgestellt, die unter dem Titel „Digitales Saarland 2035″ einen gemeinsamen Rahmen für die digitale Transformation des Landes schaffen soll. „Die Digitalisierung verändert nahezu alle Bereiche unseres Lebens […]",
       "published": 1787382000,
       "collected": 1795771119,
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796619335, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"994399c734735431d256b727cb218dae86b76bb02ed244218f5fb2434e2c62b4\", \"complete_article\": false}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
-      "summary_source": ""
+      "summary_source": "og:description"
     },
     {
       "id": "d105193e8e2c51433c39e798ef553ea3976652d85734646b2c17cd42420ec2f1",
@@ -2978,6 +3698,22 @@
       "summary_source": ""
     },
     {
+      "id": "d1a4e11236ca5e774eaa0f88e32bfecffd19a0aa8ae484911b0bf488662bc5e8",
+      "title": "Verlaufsplan",
+      "url": "https://bildung.rlp.de/informatik/fortbildung-und-beratung/weiterbildung/verlaufsplan",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1708360893,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "d338de1327083a0f41151dd06166c88eb8e2815bb2a9f858b81df84f8c7ce64c",
       "title": "Zukunftskompetenzen für alle: Saarland beim Pflichtfach Informatik bundesweit an der Spitze",
       "url": "https://www.saarland.de/mbk/DE/aktuelles/medieninformationen/2026/10/261030_pm_informatik-monitor",
@@ -2988,7 +3724,7 @@
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795771345}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796617740}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": ""
@@ -3022,7 +3758,7 @@
       "manual": 0,
       "review": "{\"status\": \"region_verified\", \"checked_at\": 1793786471, \"method\": \"regional_review\", \"text_sha256\": \"ce3190fd01e1828cf16e720cb0ed6b64cc1fc5f57eaa26b46014b3de6f09f8c9\", \"complete_article\": false}",
       "excluded": 0,
-      "match_evidence": "google_exact_query",
+      "match_evidence": "source_variant",
       "summary_source": "og:description"
     },
     {
@@ -3036,7 +3772,7 @@
       "regions": "[\"BY\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: BY",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622049}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -3154,6 +3890,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "ddb21bd24cffb16e8ebdc80d79f3786779ccbeb25212aa15ed82d640626637c2",
+      "title": "Die meisten Lehrer wünschen sich Informatik als Pflichtfach in der Schule",
+      "url": "https://www.news4teachers.de/2014/03/die-meisten-lehrer-wuenschen-sich-informatik-als-pflichtfach-in-der-schule/",
+      "source": "News4teachers",
+      "summary": "BERLIN. In vielen Schulen ist Informatik bislang nur ein Wahlfach. Nach Ansicht vieler Lehrer (73 Prozent) sollte es Pflichtfach werden. Das geht aus",
+      "published": 1395677820,
+      "collected": 1796617498,
+      "regions": "[\"BE\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BE",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
       "id": "de793a6c9bbd8ee8c97a62f17cc2b2efb415094bd5beb13940ef5527e44eecf0",
       "title": "Informatik als Pflicht? Diese Schüler aus Braunschweig lieben es",
       "url": "https://www.braunschweiger-zeitung.de/niedersachsen/braunschweig/article406609881/informatik-an-braunschweigs-schulen.html",
@@ -3180,7 +3932,7 @@
       "regions": "[\"BW\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: BW",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619512}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -3200,6 +3952,38 @@
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
+    },
+    {
+      "id": "df698d69cbce29675bd5c892de29fb6ac68402306473837633ffa660b8957b38",
+      "title": "Rheinland-Pfalz: Auf eine Informatik-Lehrkraft kommen 250 Schüler",
+      "url": "https://www.heise.de/news/Rheinland-Pfalz-Auf-eine-Informatik-Lehrkraft-kommen-250-Schueler-10509645.html",
+      "source": "heise online",
+      "summary": "",
+      "published": 1754377200,
+      "collected": 1796617482,
+      "regions": "[\"RP\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796620682}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "df96d692735642d7ea3690aa08fd59528d4785be2eae64e1aecf17aef3854fd3",
+      "title": "Rolle rückwärts: Bayern kehrt jetzt doch zum G9 zurück. Aber was passiert denn eigentlich im längeren Gymnasium?",
+      "url": "https://www.news4teachers.de/2017/04/rolle-rueckwaerts-bayern-kehrt-jetzt-doch-zum-g9-zurueck-doch-was-passiert-denn-im-laengeren-gymnasium/",
+      "source": "News4teachers",
+      "summary": "MÜNCHEN. Es war ein langer, oft quälender Prozess - doch nun besiegelt die CSU das Ende des achtjährigen Gymnasiums: Nach knapp 15 Jahren kehrt Bayern",
+      "published": 1491330744,
+      "collected": 1796617498,
+      "regions": "[\"BY\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BY",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
     },
     {
       "id": "dfecaeb6930fdb0dcdbe62a4f2561a6db8fad1aafbd09f415e37e42c9fd84933",
@@ -3282,6 +4066,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "e57d2cb8e91304051e8544a81a806cddc3a9a61de161ce60ab6a5516b0485bb8",
+      "title": "Kontakt",
+      "url": "https://bildung.rlp.de/informatik/kontakt",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1708355623,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "e6bb0d6e7428fcfcb8768db7f704c2800b91e0a476829ba17ac028ceddd14e8e",
       "title": "Widerstand gegen neues bayerisches G9 schwindet – die Reform im Überblick",
       "url": "https://www.news4teachers.de/2017/03/widerstand-gegen-neues-g9-in-bayer-schwindet-die-reform-im-ueberblick/",
@@ -3302,16 +4102,16 @@
       "title": "Sommergespräch: Das plant Streichert-Clivot in ihrem Fünf-Punkte-Programm für die Bildung im Saarland",
       "url": "https://www.saarbruecker-zeitung.de/saarland/saarland-das-fuenf-punkte-programm-von-bildungsministerin-streichert-clivot_aid-96759559",
       "source": "Saarbrücker Zeitung",
-      "summary": "",
+      "summary": "Im Sommergespräch hat die saarländische Bildungsministerin Christine Streichert-Clivot (SPD) ihre Pläne für das kommende Schuljahr skizziert: Die Lehrerausbildung will sie reformieren und die Digitalisierung an den Grundschulen voranbringen. Aber nicht auf alle Baustellen ging sie ein.",
       "published": 1693465200,
       "collected": 1795771119,
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
-      "summary_source": ""
+      "summary_source": "og:description"
     },
     {
       "id": "e8a3e83dad95bdca4733522c932538900dbde29bd9e05a2099b5b0cf03f16cf8",
@@ -3330,6 +4130,22 @@
       "summary_source": ""
     },
     {
+      "id": "e8bcf9648cb3cec65f8bdd607c4a73a0809b59efcf7f8b79854b56d14e23ac88",
+      "title": "News, Regional, Saarland: Saarland legt ressortübergreifende Digitalstrategie für 2035 vor",
+      "url": "https://www.tixio.de/1298816-saarland-legt-ressortuebergreifende-digitalstrategie-fuer-2035-vor.html",
+      "source": "tixio - Nachrichten",
+      "summary": "Politik: Digitales Saarland 2035 Saarbrücken () - Die saarländische Landesregierung hat eine ressortübergreifende Digitalstrategie mit dem Namen \"Digitales Saarland 2035\" vorgelegt. Das teilte Wirtschaftsminister Jürgen Barke (SPD) am Dienstag in … | Mehr unter: https://www.tixio.de/?p=1298816",
+      "published": 1787122800,
+      "collected": 1796617489,
+      "regions": "[\"SL\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
+      "manual": 0,
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1796619432, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"389d272e615a743d9568659a2aa7df97381af6428105b125b0a97eb324555a25\", \"complete_article\": false}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
+    },
+    {
       "id": "e8d1c1a21dff30058c56cfca64d0b4df359bf0f419fac9242d2a268d32d1b95a",
       "title": "Beim Schulfach Informatik hinkt Deutschland hinterher",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/beim-schulfach-informatik-hinkt-deutschland-hinterher-18595059.html",
@@ -3340,7 +4156,7 @@
       "regions": "[\"DE\"]",
       "reason": "Überregionaler Deutschland-Bezug",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": "og:description"
@@ -3356,7 +4172,7 @@
       "regions": "[\"BW\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: BW",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619512}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -3388,9 +4204,9 @@
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
-      "match_evidence": "google_exact_query",
+      "match_evidence": "source_variant",
       "summary_source": ""
     },
     {
@@ -3436,10 +4252,26 @@
       "regions": "[\"NI\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: NI",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": ""
+    },
+    {
+      "id": "ee549d97f3fa014a443f40248131281fb8b8b298dac2aa735c6f528359debfcd",
+      "title": "Kultusministerium schafft 1200 neue Lehrerstellen – zu wenig?",
+      "url": "https://www.news4teachers.de/2019/07/kultusministerium-schafft-1200-neue-lehrerstellen-zu-wenig/",
+      "source": "News4teachers",
+      "summary": "MÜNCHEN. Kultusminister Piazolo will knapp 1200 neue Lehrer an Bayerns Schulen holen - für bessere Förderung und mehr Digitalkompetenz. Der",
+      "published": 1564417698,
+      "collected": 1796617498,
+      "regions": "[\"BY\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BY",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
     },
     {
       "id": "eebb9cc9795986c4815582896096179b5dc28a7140a2a15cb9e9c1da6e0ddd04",
@@ -3474,6 +4306,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "f31e8da3685c108dc64f49872af0bdbdb73b09e2365b62832229bb25a416eb65",
+      "title": "Aktuelle Kurse",
+      "url": "https://bildung.rlp.de/informatik/fortbildung-und-beratung/weiterbildung/aktuelle-kurse",
+      "source": "Bildungsserver - RLP",
+      "summary": "",
+      "published": 1708528199,
+      "collected": 1796617483,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622258}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "f4f76bf19a5b9d7f6d757b4b179fa5dc5fcfa98e65a199b84c59db46fe0aaf12",
       "title": "Meppen: Windthorst-Gymnasium führt Pflichtfach Informatik ein",
       "url": "https://www.noz.de/lokales/meppen/artikel/meppen-windthorst-gymnasium-ist-vorreiter-in-sachen-informatik-41984845",
@@ -3506,20 +4354,36 @@
       "summary_source": "og:description"
     },
     {
+      "id": "f68c125dfb41c86af4f55c57b0ac831106c0b5a2896c4e621d970dc97c2003d8",
+      "title": "Informatik soll am Gymi Pflichtfach werden",
+      "url": "https://www.vaterland.li/regional/schweiz/informatik-soll-am-gymi-pflichtfach-werden-art-297816",
+      "source": "vaterland.li",
+      "summary": "",
+      "published": 1509346800,
+      "collected": 1796617482,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "f778a9a16eda78f84b2c444e7c777d5f9031dff98243f22391b5aa2bd2a823cf",
       "title": "Neue Materialien für Unterricht: Wie saarländische Schüler zu kleinen Ingenieuren und IT-Chefs werden sollen",
       "url": "https://www.saarbruecker-zeitung.de/saarland/saarland-kostenlose-materialen-fuer-lehrer-zum-thema-it_aid-135725915",
       "source": "Saarbrücker Zeitung",
-      "summary": "",
+      "summary": "Der Bildungscampus Saarland hat neue Lernmaterialien entworfen, die allen Kindern einen haptischen Zugang zu Themen wie IT und Ingenieurwissenschaft ermöglichen sollen. Diese dürfen Lehrer kostenlos an bisher fünf Bibliotheken saarlandweit ausleihen.",
       "published": 1795161600,
       "collected": 1795771119,
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795771345}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796617740}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
-      "summary_source": ""
+      "summary_source": "og:description"
     },
     {
       "id": "f7de53f8255e4e2a5a032f5bd1287882cc10365965254d4eb2bf38af200fd8fe",
@@ -3548,7 +4412,7 @@
       "regions": "[\"RP\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: RP",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619622}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -3564,7 +4428,39 @@
       "regions": "[\"SL\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796618470}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "fb84f709341d4917a98638115034eb529737b19245552814113894dfdcca024f",
+      "title": "Rückkehr zu G9 in Bayern: Die Reform steht – Kabinett und CSU Fraktion (fast) einig",
+      "url": "https://www.news4teachers.de/2017/03/g9-rueckkkehr-in-bayern-opposition-warnt-vor-drohendem-lehrermangel/",
+      "source": "News4teachers",
+      "summary": "MÜNCHEN. Am Samstag traf sich der von Ministerpräsident Horst Seehofer eingesetzte Kabinettsausschuss, zur Rückkehr zum neunjährigen Abitur mit",
+      "published": 1490505295,
+      "collected": 1796617498,
+      "regions": "[\"BY\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BY",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "fbc7800972c2549c69a5de51af078d97f56e16b839bf0f3b86edce0854beedf1",
+      "title": "Programmierunterricht statt 2. Fremdsprache26.05.2022, 20:09",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaE1yaEptbzFwclhmYmh2cENMTE80bHpwdmRqTklVMkZwSUFoYmlYajFFT3lBVWxpekNVdGNIdjR0c2Nld0Q3c3hUcEpVYUIzbWV4QmFzaWpteVYxZEhEcU9CS29IZUtLX25Od25YRnBDVlhsNnFPaFMza0pUQ05MTW5zVkQwMlIwQWZvMS1R?oc=5",
+      "source": "Der Lehrerfreund",
+      "summary": "",
+      "published": 1652684400,
+      "collected": 1796617482,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796622287}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -3612,7 +4508,7 @@
       "regions": "[\"NI\"]",
       "reason": "Regionale Begriffe in Titel oder Feedtext: NI",
       "manual": 0,
-      "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1796619622}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -3634,6 +4530,22 @@
       "summary_source": ""
     },
     {
+      "id": "ff2d19121a168804cac3b6f9e92362186868e94a9bf427dd9d14f78013a1ae92",
+      "title": "Informatik als Pflichtfach: Maxe in Delmenhorst bei Pilophase dabei",
+      "url": "https://www.weser-kurier.de/stadt-delmenhorst/informatik-als-pflichtfach-maxe-in-delmenhorst-bei-pilophase-dabei-doc7mrsu800iggzob7sdkb",
+      "source": "Weser Kurier",
+      "summary": "Alle Neuntklässler am Maxe in Delmenhorst lernen seit diesem Schuljahr Programmieren. Denn für sie ist Informatik nun ein Pflichtfach. Das Gymnasium wurde für eine Pilophase auserkoren.",
+      "published": 1663311600,
+      "collected": 1796617485,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
       "id": "ff38e71fe0a6d1993cf06c8da547d02aac370233fd83b3989be6796d268e2ced",
       "title": "KInsecta – Insekten zählen und erkennen mit KI",
       "url": "https://www.schulministerium.nrw/kinsecta-insekten-zaehlen-und-erkennen-mit-ki",
@@ -3650,5 +4562,5 @@
       "summary_source": "og:description"
     }
   ],
-  "last_success": "2026-11-27T09:18:54+00:00"
+  "last_success": "2026-12-07T04:25:06+00:00"
 }
