@@ -19,6 +19,7 @@ jobs:
       # Always execute trusted main code, never issue content or a proposed branch.
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           ref: main
           persist-credentials: false
       - name: Ausgangsstand festhalten
@@ -27,6 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python scripts/refresh_news.py
       - name: Vorschlag als Daten prüfen
         id: proposal
         run: python scripts/propose_correction.py
@@ -49,10 +51,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           ref: ${{ needs.propose.outputs.source_sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python scripts/refresh_news.py
       - name: Geprüften Vorschlag erneut aus Ereignisdaten lesen
         id: proposal
         run: python scripts/propose_correction.py

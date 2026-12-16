@@ -75,6 +75,10 @@ function collect(): array {
     try {
         $sources=json_decode(file_get_contents(__DIR__.'/sources.json'),true);
         $queries=$sources['queries'];
+        // Separate recent results from high-ranking archive hits, with overlap.
+        foreach ($sources['queries'] as $query) {
+            if (!str_contains($query,'site:')) $queries[]=$query.' when:30d';
+        }
         foreach (array_slice(regions(),0,16) as $name) $queries[]='"Pflichtfach Informatik" "'.$name.'"';
         $feeds=array_map(fn($q)=>'https://news.google.com/rss/search?'.http_build_query(['q'=>$q,'hl'=>'de','gl'=>'DE','ceid'=>'DE:de']),$queries);
         $feeds=array_merge($feeds,array_column($sources['feeds'],'url'),$config['extra_feeds']); $count=0; $errors=[]; $success=0;

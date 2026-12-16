@@ -28,6 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           ref: main
           persist-credentials: false
       - name: Ausgangsstand festhalten
@@ -47,12 +48,12 @@ jobs:
         run: |
           php tests/run.php
           python -m unittest discover -s tests -p 'test_*.py'
+      - run: python scripts/refresh_news.py
       - name: Versionierten Nachrichtenbestand laden
         run: php bin/import.php < data/articles.json
       - name: Quellen einsammeln
         id: collect
-        continue-on-error: true
-        run: php bin/collect.php
+        run: php bin/collect.php --allow-partial
       - name: Originaladressen auflösen und Volltexte abrufen
         run: python scripts/fulltexts.py "$NEWS_DB" 0
       - uses: actions/cache@v4
@@ -72,7 +73,8 @@ jobs:
         run: python scripts/review.py --db "$NEWS_DB" --limit "$REVIEW_LIMIT"
       - name: Nachrichtenmetadaten exportieren und prüfen
         run: |
-          python scripts/news_data.py export --db "$NEWS_DB"
+          python scripts/news_data.py export --db "$NEWS_DB" --output "$RUNNER_TEMP/collected.json"
+          python scripts/refresh_news.py "$RUNNER_TEMP/collected.json"
           python scripts/news_data.py validate
           python scripts/build_static.py
       - name: Geprüfte Metadaten übergeben
@@ -86,7 +88,7 @@ jobs:
         if: always()
         run: |
           echo 'Nachrichtensammlung: ${{ steps.collect.outcome }}' >> "$GITHUB_STEP_SUMMARY"
-          echo 'Nur Metadaten werden vorgeschlagen. Nach manuellem Merge veröffentlicht Pages den neuen Bestand. Modell und Volltextcache verbleiben auf dem Runner.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Nur Metadaten werden vorgeschlagen. Pages veröffentlicht den geprüften Bestand nach erfolgreichem Lauf. Modell und Volltextcache verbleiben auf dem Runner.' >> "$GITHUB_STEP_SUMMARY"
   propose:
     needs: update
     runs-on: ubuntu-latest
