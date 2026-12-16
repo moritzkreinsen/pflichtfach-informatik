@@ -17,7 +17,7 @@ Die Actions-Freigabe ist auf eigene Actions und diese ausdrücklich ausgewählte
 
 Die Datenverarbeitung und Tests laufen mit Leserechten, ohne gespeicherte Git-Zugangsdaten im Checkout. Nur separate, kurze Jobs zur PR-Erstellung erhalten `contents: write` und `pull-requests: write`. Sie führen weder Paketinstallationen von Drittanbietern noch Quellenabrufe oder Modelle aus. Zwischen den Jobs werden ausschließlich geprüfte Artikelmetadaten übergeben; Volltexte, SQLite und Besucherinformationen sind keine Artefakte. Der Pages-Deployment-Job erhält nur `pages: write` und `id-token: write`.
 
-Zur Deaktivierung eines Ablaufs dessen ENABLE-Variable auf `false` setzen. Wiederkehrende Änderungen am Nachrichtenbestand werden weiterhin als PR geprüft; erst der manuelle Merge veröffentlicht sie. Es sind keine Datenbank-, SSH- oder persönlichen GitHub-Tokens als Secrets nötig.
+Zur Deaktivierung eines Ablaufs dessen ENABLE-Variable auf `false` setzen. Erfolgreiche Sammelläufe lösen die Veröffentlichung aus. Kategorieänderungen bleiben freigabepflichtig. Es sind keine Datenbank-, SSH- oder persönlichen GitHub-Tokens als Secrets nötig.
 
 ## Tokens
 
@@ -37,9 +37,9 @@ Ein gültiger Vorschlag ändert ausschließlich `data/category-overrides.json` a
 
 `weekly-news.yml` ist für Montag 04:17 UTC vorbereitet (05:17 MEZ / 06:17 MESZ). Der Runner importiert `data/articles.json` in eine temporäre SQLite-Datenbank, sammelt Suchtreffer nach der dokumentierten Suchstrategie, löst Quellenlinks auf und lädt zugängliche Volltexte und Originalteaser. `summary_source` hält die Herkunft des Teasers fest; die Modellprüfung verändert ihn nicht. Ein offenes Modell läuft ausschließlich auf dem temporären Runner. Standardmäßig werden maximal 40 Volltexte geprüft; nach zwei Stunden beginnt keine weitere Modellprüfung. Kein Modell wird auf dem lokalen Rechner installiert.
 
-Der Export verwendet eine feste Feldliste. Besucherhistorie, Sitzungsschlüssel, IP-Daten und Volltexte gelangen weder in den Daten-PR noch ins Pages-Artefakt. Der neue Nachrichtenbestand wird als PR auf `data/news-<Lauf-ID>` vorgeschlagen. **Er erscheint erst nach manueller Prüfung und Merge**, entsprechend der Projektregel für `main`. Der Modelllauf kann Kosten für Runner-Minuten verursachen und ist keine redaktionelle Garantie. GitHub-Zeitpläne sind nicht minutengenau garantiert.
+Der Export verwendet eine feste Feldliste. Besucherhistorie, Sitzungsschlüssel, IP-Daten und Volltexte gelangen weder in den Daten-PR noch ins Pages-Artefakt. Der neue Nachrichtenbestand wird als PR auf `data/news-<Lauf-ID>` vorgeschlagen. Pages veröffentlicht die validierten Artikel nach einem erfolgreichen Wochenlauf. Der PR dient der Übernahme in die versionierte Basis. Es gibt keinen automatischen Merge. Der Modelllauf kann Kosten für Runner-Minuten verursachen und ist keine redaktionelle Garantie. GitHub-Zeitpläne sind nicht minutengenau garantiert.
 
-Ein fehlgeschlagener Modell- oder Exportlauf ersetzt den veröffentlichten Datenbestand nicht. Einzelne nicht erreichbare Nachrichtenquellen können übersprungen werden. Noch offene Daten-PRs vor dem nächsten Lauf prüfen; es werden keine Konflikte automatisch aufgelöst und keine Branches mit Force-Push überschrieben.
+Ein fehlgeschlagener Modell- oder Exportlauf ersetzt den veröffentlichten Datenbestand nicht. Einzelne nicht erreichbare Nachrichtenquellen können übersprungen werden. Pages, Sammlung und Korrekturprüfung ergänzen den Basisbestand aus neueren Wochenbranches anhand von Artikel-ID und URL. Nur die JSON-Datei wird gelesen. Bestehende Artikel und manuelle Zuordnungen haben Vorrang. Den jüngsten Datenbranch bis zur Übernahme oder bis zum nächsten kumulativen Stand behalten. Bei Ausfall aller Feeds bricht der Lauf ab. Für offene Daten-PRs gilt weiterhin, es werden keine Konflikte automatisch aufgelöst und keine Branches mit Force-Push überschrieben.
 
 ## Daten und Ausgabe
 

@@ -27,3 +27,5 @@ Beispiele für unterschiedliche Ausdrucksweisen finden sich bei der [KMK](https:
 ## Personennamen bei der Länderzuordnung
 
 Explizite Nennungen von Julia Willie Hamburg, Julia Hamburg oder Ministerin Hamburg zählen nicht als Hinweis auf das Bundesland Hamburg. Andere Ortsnennungen desselben Beitrags bleiben auswertbar; der Name allein führt auch nicht automatisch zu Niedersachsen. Diese Unterscheidung gilt für die regelbasierte Zuordnung und den Auftrag an die Volltextprüfung. Zwei entsprechende Fehlzuordnungen im vorhandenen Bestand sind über die Zuordnungsdatei auf Niedersachsen korrigiert.
+
+Für jede allgemeine Google-News-Abfrage gibt es zusätzlich einen Durchlauf für die letzten 30 Tage. Das überlappende Zeitfenster ergänzt die Archivsuche. Die Aufnahmebedingungen bleiben gleich. Beim Abgleich der Wochenstände werden identische Artikel-IDs und bereits vorhandene Zieladressen übersprungen.
