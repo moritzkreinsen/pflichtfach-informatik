@@ -32,6 +32,6 @@ Für jede allgemeine Google-News-Abfrage gibt es zusätzlich einen Durchlauf fü
 
 ## Bestätigte Ausschlüsse
 
-In `data/exclusions.json` stehen bestätigte Fälle nach Artikel-ID mit Titel, Quelle, Zieladresse, Issue-Nummer und Grund. Die Gründe sind fehlender Themenbezug (`unrelated`), anderes Fach oder Wahlpflichtangebot (`other_subject`) und keine Nachricht (`not_news`). Der Workflow übernimmt die Artikelangaben aus dem Bestand. Das Issue darf nur die ID, die bisherigen Regionen, die Formatversion und einen vorgegebenen Grund enthalten.
+In `data/exclusions.json` stehen bestätigte Fälle nach Artikel-ID mit Titel, Quelle, Zieladresse und Issue-Nummer. Der Workflow übernimmt die Artikelangaben aus dem Bestand. Die Checkbox „Beitrag ausschließen“ deaktiviert die Regionsauswahl. Das Issue enthält nur Formatversion, Artikel-ID und `exclude: true`. Bereits erstellte Vorschläge mit einem der früheren Gründe bleiben gültig.
 
 Die Rohdaten bleiben für die Auswertung erhalten. Beim statischen Build werden Treffer mit derselben ID oder identischer URL ausgefiltert. Für eine Rücknahme den Eintrag per PR entfernen. Wiederkehrende Fehlertypen können anhand der Liste manuell geprüft und als Suchregeln mit Gegenbeispielen ergänzt werden. Ein einzelner Ausschluss sperrt keine ganze Quelle und keine Schlagwörter. Bei passenden Beiträgen mit falschem Bundesland, etwa wegen eines Personennamens, genügt eine regionale Korrektur.

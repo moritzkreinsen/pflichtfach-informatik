@@ -31,7 +31,7 @@ def main():
             branch = 'data/exclusion-' + number
             files = ['data/exclusions.json']
             title = 'Beitrag ausschließen (#' + number + ')'
-            body = 'Nach Freigabe entfällt der Beitrag in Webseite und RSS. Titel, Quelle und Grund bleiben in der Ausschlussliste dokumentiert.\n\nCloses #' + number
+            body = 'Nach Freigabe entfällt der Beitrag in Webseite und RSS. Titel, Quelle und Issue-Nummer bleiben in der Ausschlussliste dokumentiert.\n\nCloses #' + number
     else:
         number = os.environ['GITHUB_RUN_ID']
         if not re.fullmatch('[1-9][0-9]*', number): raise ValueError('Ungültige Lauf-ID')

@@ -15,7 +15,7 @@ def parse_proposal(body, payload, overrides):
             result[key] = value
         return result
     proposal = json.loads(match[1], object_pairs_hook=unique)
-    if not isinstance(proposal, dict) or set(proposal) not in ({'version', 'article_id', 'previous_regions', 'regions'}, {'version', 'article_id', 'previous_regions', 'exclude'}) or type(proposal['version']) is not int or proposal['version'] != 1:
+    if not isinstance(proposal, dict) or set(proposal) not in ({'version','article_id','exclude'}, {'version', 'article_id', 'previous_regions', 'regions'}, {'version', 'article_id', 'previous_regions', 'exclude'}) or type(proposal['version']) is not int or proposal['version'] != 1:
         raise ValueError('Ungültige Vorschlagsfelder')
     article_id = proposal['article_id']
     if not isinstance(article_id, str) or not re.fullmatch('[a-f0-9]{64}', article_id):
@@ -23,6 +23,10 @@ def parse_proposal(body, payload, overrides):
     articles = {a['id']: a for a in public_articles(payload, overrides)}
     if article_id not in articles:
         raise ValueError('Artikel nicht vorhanden')
+    if 'previous_regions' not in proposal:
+        if proposal['exclude'] is not True:
+            raise ValueError('Ungültiger Ausschluss')
+        return article_id, None
     previous = proposal['previous_regions']
     if not isinstance(previous, list) or any(not isinstance(c, str) for c in previous):
         raise ValueError('Ungültiger Ausgangsstand')
@@ -55,11 +59,13 @@ if __name__ == '__main__':
         if os.environ.get('GITHUB_OUTPUT'):
             with open(os.environ['GITHUB_OUTPUT'], 'a') as f: f.write('valid=false\n')
         raise SystemExit(0)
-    if isinstance(codes, str):
+    if codes is None or isinstance(codes, str):
         entries = load_exclusions()
         article = next(a for a in payload['articles'] if a['id'] == article_id)
         entries[article_id] = {k: article[k] for k in ('title','source','url')}
-        entries[article_id].update(reason=codes, issue=issue['number'])
+        entries[article_id]['issue'] = issue['number']
+        if codes is not None:
+            entries[article_id]['reason'] = codes
         write_json(ROOT / 'data/exclusions.json', dict(sorted(entries.items())))
         kind = 'exclusion'
     else:

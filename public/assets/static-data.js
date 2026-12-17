@@ -23,8 +23,8 @@ window.staticNews = {
     const page = Math.min(Math.max(1, Number(params.get('page')) || 1), Math.max(1, Math.ceil(items.length / 20)));
     return {...data, counts, total: items.length, page, articles: items.slice((page - 1) * 20, page * 20)};
   },
-  proposal(article, codes, reason) {
-    if (reason) return {version: 1, article_id: article.id, previous_regions: [...article.regions].sort(), exclude: reason};
+  proposal(article, codes, exclude = false) {
+    if (exclude) return {version: 1, article_id: article.id, exclude: true};
     const values = [...new Set(codes)].sort();
     if (!values.length) throw Error('Bitte mindestens eine Region auswählen.');
     if (values.length > 1 && (values.includes('DE') || values.includes('UNK')))

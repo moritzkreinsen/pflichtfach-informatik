@@ -5,6 +5,14 @@ from test_static import fixture, ID, build, parse_proposal
 from news_data import public_articles
 
 class ExclusionTests(unittest.TestCase):
+    def test_checkbox_without_regions(self):
+        def body(**fields):
+            return '```json\n' + json.dumps(dict(version=1,article_id=ID,**fields)) + '\n```'
+        self.assertEqual(parse_proposal(body(exclude=True), fixture(), {ID:['HE']}), (ID,None))
+        for fields in [dict(exclude=False),dict(exclude=1),dict(exclude=True,regions=['NW'])]:
+            with self.assertRaises(ValueError):
+                parse_proposal(body(**fields), fixture(), {})
+
     def test_issue(self):
         def body(**changes):
             data = dict(version=1, article_id=ID, previous_regions=['NW'], exclude='unrelated')

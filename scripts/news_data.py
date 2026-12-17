@@ -69,8 +69,8 @@ def load_exclusions():
         raise ValueError('Ungültige Ausschlussliste')
     for key, row in entries.items():
         if (not re.fullmatch('[a-f0-9]{64}', key) or not isinstance(row, dict)
-                or set(row) != {'title','source','url','reason','issue'}
-                or row['reason'] not in EXCLUSION_REASONS
+                or set(row) - {'reason'} != {'title','source','url','issue'}
+                or ('reason' in row and row['reason'] not in EXCLUSION_REASONS)
                 or type(row['issue']) is not int or row['issue'] < 1
                 or not all(isinstance(row[k], str) and row[k] for k in ('title','source','url'))
                 or urlsplit(row['url']).scheme not in ('http','https')):

@@ -8,6 +8,6 @@
 
 main{padding-top:32px}
 
-#proposal-kind{display:block;width:100%;margin:6px 0 16px;white-space:normal;height:auto}
+.exclude-option{display:flex;align-items:center;gap:6px;margin:12px 0 16px;font-weight:600}
 #edit-regions[hidden]{display:none}
 .rss-icon{vertical-align:-3px;flex-shrink:0;margin-right:4px}
