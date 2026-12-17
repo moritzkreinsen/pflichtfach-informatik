@@ -34,11 +34,13 @@ Der Sammler kann unabhängig von der Webseite ausgeführt werden. Er benötigt P
 
 Die Vorschautexte werden unverändert aus dem RSS-Teaser oder den Beschreibungsmetadaten der passenden Originalseite übernommen; lediglich HTML und Leerraum werden normalisiert. Das Modell erzeugt keine Vorschautexte. Ohne belegbaren Originalteaser bleibt der Bereich leer. Bereits gespeicherte Texte ohne Herkunftsnachweis werden nicht als Quellentexte ausgegeben.
 
-## Zuordnung vorschlagen
+## Zuordnung oder Ausschluss vorschlagen
 
 Am Beitrag lassen sich die gewünschten Regionen auswählen. Anschließend öffnet sich ein vorausgefülltes GitHub-Issue. Nach einer gegebenenfalls nötigen Anmeldung muss der Vorschlag dort nur noch abgesendet werden; ein eigener Text ist nicht erforderlich.
 
 Bei eingerichteter Vorschlagsautomation entsteht daraus ein Pull Request mit der Datenänderung. Nach Prüfung und Übernahme wird die korrigierte Zuordnung veröffentlicht. Dafür brauchen Besucher Zugriff auf das angegebene Repository. Die Webseite speichert keine GitHub-Zugangsdaten.
+
+Auf der statischen Webseite lässt sich unter „Zuordnung“ auch der Ausschluss eines unpassenden Beitrags beantragen. Wähle den Grund und sende das vorausgefüllte Issue auf GitHub ab. Nach Freigabe des Daten-PRs verschwindet der Beitrag aus der Suche, den regionalen Zählungen und allen RSS-Feeds.
 
 ## RSS und JSON
 

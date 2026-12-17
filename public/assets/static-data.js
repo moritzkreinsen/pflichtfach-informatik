@@ -23,7 +23,8 @@ window.staticNews = {
     const page = Math.min(Math.max(1, Number(params.get('page')) || 1), Math.max(1, Math.ceil(items.length / 20)));
     return {...data, counts, total: items.length, page, articles: items.slice((page - 1) * 20, page * 20)};
   },
-  proposal(article, codes) {
+  proposal(article, codes, reason) {
+    if (reason) return {version: 1, article_id: article.id, previous_regions: [...article.regions].sort(), exclude: reason};
     const values = [...new Set(codes)].sort();
     if (!values.length) throw Error('Bitte mindestens eine Region auswählen.');
     if (values.length > 1 && (values.includes('DE') || values.includes('UNK')))
@@ -35,7 +36,7 @@ window.staticNews = {
   issueURL(repository, proposal) {
     if (!/^[\w.-]+\/[\w.-]+$/.test(repository)) throw Error('Ungültiges Repository.');
     const url = new URL(`https://github.com/${repository}/issues/new`);
-    url.searchParams.set('title', `Zuordnung: ${proposal.article_id.slice(0, 12)} → ${proposal.regions.join(', ')}`);
+    url.searchParams.set('title', proposal.exclude ? `Ausschluss: ${proposal.article_id.slice(0, 12)}` : `Zuordnung: ${proposal.article_id.slice(0, 12)} → ${proposal.regions.join(', ')}`);
     url.searchParams.set('body', '```json\n' + JSON.stringify(proposal, null, 2) + '\n```');
     url.searchParams.set('template', 'category-correction.md');
     return url.href;
