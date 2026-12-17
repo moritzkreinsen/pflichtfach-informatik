@@ -1,6 +1,6 @@
 """Turn a strict, untrusted issue payload into a single data-file change."""
 import argparse, json, os, re
-from news_data import ROOT, load_articles, load_overrides, public_articles, valid_regions, read_json, write_json
+from news_data import EXCLUSION_REASONS, load_exclusions, ROOT, load_articles, load_overrides, public_articles, valid_regions, read_json, write_json
 
 def parse_proposal(body, payload, overrides):
     if not isinstance(body, str) or len(body) > 3000:
@@ -15,7 +15,7 @@ def parse_proposal(body, payload, overrides):
             result[key] = value
         return result
     proposal = json.loads(match[1], object_pairs_hook=unique)
-    if not isinstance(proposal, dict) or set(proposal) != {'version', 'article_id', 'previous_regions', 'regions'} or type(proposal['version']) is not int or proposal['version'] != 1:
+    if not isinstance(proposal, dict) or set(proposal) not in ({'version', 'article_id', 'previous_regions', 'regions'}, {'version', 'article_id', 'previous_regions', 'exclude'}) or type(proposal['version']) is not int or proposal['version'] != 1:
         raise ValueError('Ungültige Vorschlagsfelder')
     article_id = proposal['article_id']
     if not isinstance(article_id, str) or not re.fullmatch('[a-f0-9]{64}', article_id):
@@ -28,6 +28,10 @@ def parse_proposal(body, payload, overrides):
         raise ValueError('Ungültiger Ausgangsstand')
     if sorted(previous) != sorted(articles[article_id]['regions']):
         raise ValueError('Die Zuordnung wurde inzwischen geändert. Bitte den Vorschlag im Portal erneut öffnen.')
+    if 'exclude' in proposal:
+        if not isinstance(proposal['exclude'], str) or proposal['exclude'] not in EXCLUSION_REASONS:
+            raise ValueError('Unbekannter Ausschlussgrund')
+        return article_id, proposal['exclude']
     codes = valid_regions(proposal['regions'])
     if codes == sorted(previous):
         raise ValueError('Die Zuordnung ist unverändert')
@@ -51,8 +55,17 @@ if __name__ == '__main__':
         if os.environ.get('GITHUB_OUTPUT'):
             with open(os.environ['GITHUB_OUTPUT'], 'a') as f: f.write('valid=false\n')
         raise SystemExit(0)
-    overrides[article_id] = codes
-    write_json(ROOT / 'data/category-overrides.json', dict(sorted(overrides.items())))
+    if isinstance(codes, str):
+        entries = load_exclusions()
+        article = next(a for a in payload['articles'] if a['id'] == article_id)
+        entries[article_id] = {k: article[k] for k in ('title','source','url')}
+        entries[article_id].update(reason=codes, issue=issue['number'])
+        write_json(ROOT / 'data/exclusions.json', dict(sorted(entries.items())))
+        kind = 'exclusion'
+    else:
+        overrides[article_id] = codes
+        write_json(ROOT / 'data/category-overrides.json', dict(sorted(overrides.items())))
+        kind = 'correction'
     if os.environ.get('GITHUB_OUTPUT'):
-        with open(os.environ['GITHUB_OUTPUT'], 'a') as f: f.write(f'valid=true\nissue={issue["number"]}\n')
+        with open(os.environ['GITHUB_OUTPUT'], 'a') as f: f.write(f'valid=true\nkind={kind}\nissue={issue["number"]}\n')
     print('Kategorie-Vorschlag validiert.')

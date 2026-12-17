@@ -61,10 +61,28 @@ def load_overrides(payload, path=ROOT / 'data/category-overrides.json'):
         raise ValueError('Korrektur für unbekannten Artikel')
     return {key: valid_regions(value) for key, value in values.items()}
 
+EXCLUSION_REASONS = {'unrelated', 'other_subject', 'not_news'}
+
+def load_exclusions():
+    entries = read_json(ROOT / 'data/exclusions.json')
+    if not isinstance(entries, dict):
+        raise ValueError('Ungültige Ausschlussliste')
+    for key, row in entries.items():
+        if (not re.fullmatch('[a-f0-9]{64}', key) or not isinstance(row, dict)
+                or set(row) != {'title','source','url','reason','issue'}
+                or row['reason'] not in EXCLUSION_REASONS
+                or type(row['issue']) is not int or row['issue'] < 1
+                or not all(isinstance(row[k], str) and row[k] for k in ('title','source','url'))
+                or urlsplit(row['url']).scheme not in ('http','https')):
+            raise ValueError('Ungültiger Ausschluss')
+    return entries
+
 def public_articles(payload, overrides):
+    exclusions = load_exclusions()
+    blocked_urls = {entry['url'] for entry in exclusions.values()}
     result = []
     for a in payload['articles']:
-        if a['excluded']:
+        if a['excluded'] or a['id'] in exclusions or a['url'] in blocked_urls:
             continue
         item = {key: a[key] for key in ('id', 'title', 'url', 'source', 'summary', 'published')}
         if not a.get('summary_source'): item['summary'] = ''

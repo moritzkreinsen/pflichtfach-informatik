@@ -64,5 +64,6 @@ jobs:
         if: steps.proposal.outputs.valid == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
+          PROPOSAL_KIND: ${{ steps.proposal.outputs.kind }}
           CORRECTION_ISSUE: ${{ steps.proposal.outputs.issue }}
         run: python scripts/open_data_pr.py correction
