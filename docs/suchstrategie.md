@@ -29,3 +29,9 @@ Beispiele für unterschiedliche Ausdrucksweisen finden sich bei der [KMK](https:
 Explizite Nennungen von Julia Willie Hamburg, Julia Hamburg oder Ministerin Hamburg zählen nicht als Hinweis auf das Bundesland Hamburg. Andere Ortsnennungen desselben Beitrags bleiben auswertbar; der Name allein führt auch nicht automatisch zu Niedersachsen. Diese Unterscheidung gilt für die regelbasierte Zuordnung und den Auftrag an die Volltextprüfung. Zwei entsprechende Fehlzuordnungen im vorhandenen Bestand sind über die Zuordnungsdatei auf Niedersachsen korrigiert.
 
 Für jede allgemeine Google-News-Abfrage gibt es zusätzlich einen Durchlauf für die letzten 30 Tage. Das überlappende Zeitfenster ergänzt die Archivsuche. Die Aufnahmebedingungen bleiben gleich. Beim Abgleich der Wochenstände werden identische Artikel-IDs und bereits vorhandene Zieladressen übersprungen.
+
+## Bestätigte Ausschlüsse
+
+In `data/exclusions.json` stehen bestätigte Fälle nach Artikel-ID mit Titel, Quelle, Zieladresse, Issue-Nummer und Grund. Die Gründe sind fehlender Themenbezug (`unrelated`), anderes Fach oder Wahlpflichtangebot (`other_subject`) und keine Nachricht (`not_news`). Der Workflow übernimmt die Artikelangaben aus dem Bestand. Das Issue darf nur die ID, die bisherigen Regionen, die Formatversion und einen vorgegebenen Grund enthalten.
+
+Die Rohdaten bleiben für die Auswertung erhalten. Beim statischen Build werden Treffer mit derselben ID oder identischer URL ausgefiltert. Für eine Rücknahme den Eintrag per PR entfernen. Wiederkehrende Fehlertypen können anhand der Liste manuell geprüft und als Suchregeln mit Gegenbeispielen ergänzt werden. Ein einzelner Ausschluss sperrt keine ganze Quelle und keine Schlagwörter. Bei passenden Beiträgen mit falschem Bundesland, etwa wegen eines Personennamens, genügt eine regionale Korrektur.
