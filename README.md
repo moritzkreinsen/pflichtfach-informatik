@@ -40,7 +40,7 @@ Am Beitrag lassen sich die gewünschten Regionen auswählen. Anschließend öffn
 
 Bei eingerichteter Vorschlagsautomation entsteht daraus ein Pull Request mit der Datenänderung. Nach Prüfung und Übernahme wird die korrigierte Zuordnung veröffentlicht. Dafür brauchen Besucher Zugriff auf das angegebene Repository. Die Webseite speichert keine GitHub-Zugangsdaten.
 
-Auf der statischen Webseite lässt sich unter „Zuordnung“ auch der Ausschluss eines unpassenden Beitrags beantragen. Wähle den Grund und sende das vorausgefüllte Issue auf GitHub ab. Nach Freigabe des Daten-PRs verschwindet der Beitrag aus der Suche, den regionalen Zählungen und allen RSS-Feeds.
+Auf der statischen Webseite lässt sich unter „Zuordnung“ auch der Ausschluss eines unpassenden Beitrags beantragen. Aktiviere „Beitrag ausschließen“ ohne Auswahl einer Region und sende das vorausgefüllte Issue auf GitHub ab. Nach Freigabe des Daten-PRs verschwindet der Beitrag aus der Suche, den regionalen Zählungen und allen RSS-Feeds.
 
 ## RSS und JSON
 

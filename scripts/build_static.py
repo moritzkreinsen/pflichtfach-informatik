@@ -1,5 +1,5 @@
 """Build a self-contained site: only allowlisted assets and public metadata."""
-import argparse, itertools, json, re, shutil
+import hashlib, argparse, itertools, json, re, shutil
 from pathlib import Path
 from email.utils import formatdate
 from xml.etree import ElementTree as ET
@@ -45,13 +45,7 @@ def build(out, payload=None, overrides=None, config=None):
     html = html.replace('Die regionale Zuordnung kann direkt am Beitrag korrigiert werden.', 'Über „Zuordnung“ lassen sich regionale Korrekturen und der Ausschluss unpassender Beiträge vorschlagen.')
     html = html.replace('Zuordnung korrigieren</h2>', 'Zuordnung vorschlagen</h2>')
     html = html.replace('Öffentliche Änderung ohne Anmeldung. Zum Schutz vor automatisierten Änderungen ist die Anzahl der Änderungen begrenzt.', 'Auf GitHub sind der Vorschlag und die Artikel-ID bereits ausgefüllt. Melde dich dort an und klicke auf „Issue erstellen“. Nach Prüfung wird die Änderung veröffentlicht.')
-    html = html.replace('<div id="edit-regions"', """<label for="proposal-kind">Art des Vorschlags</label>
-    <select id="proposal-kind">
-      <option value="">Region ändern</option>
-      <option value="unrelated">Ausschluss – kein Bezug zum Pflichtfach Informatik</option>
-      <option value="other_subject">Ausschluss – anderes Fach oder Wahlpflichtfach</option>
-      <option value="not_news">Ausschluss – keine Nachricht (z. B. Übersichtsseite)</option>
-    </select>
+    html = html.replace('<div id="edit-regions"', """<label class="exclude-option"><input id="exclude-article" type="checkbox"> Beitrag ausschließen</label>
     <p id="exclude-note" hidden>Nach Bestätigung entfällt dieser Beitrag auf der Webseite und in allen RSS-Feeds.</p>
     <div id="edit-regions" """)
     html = html.replace('Zuordnung speichern</button>', 'Vorschlag auf GitHub öffnen ↗</button>')
@@ -60,6 +54,9 @@ def build(out, payload=None, overrides=None, config=None):
     html = html.replace('<input id="feed-url" readonly>', '<input id="feed-url" readonly><span id="feed-note" class="muted small" role="status"></span>')
     if '<?php' in html:
         raise ValueError('Nicht aufgelöstes PHP im statischen Export')
+    for name in ('style.css', 'static-data.js', 'app.js'):
+        digest = hashlib.sha256((out / 'assets' / name).read_bytes()).hexdigest()[:12]
+        html = html.replace(f'assets/{name}"', f'assets/{name}?v={digest}"')
     (out / 'index.html').write_text(html)
     (out / '.nojekyll').write_text('')
     items = public_articles(payload, overrides)
