@@ -18,6 +18,22 @@
       "summary_source": "description"
     },
     {
+      "id": "01127c1350e3ebe2250d6d13a0a761daf3dea013bc1ef58434c58a8b77eaa764",
+      "title": "Austausch zu „G9“ und neuen Ansätzen im Unterricht",
+      "url": "https://stm.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/austausch-zu-g9-und-neuen-ansaetzen-im-unterricht-1",
+      "source": "Staatsministerium Baden-Württemberg",
+      "summary": "Zum Austausch über die bevorstehenden Änderungen durch die Einführung des neunjährigen Gymnasiums (G9) besuchten Ministerpräsident Winfried Kretschmann und Kultusministerin Theresa Schopper ein Stuttgarter Gymnasium.",
+      "published": 1739347200,
+      "collected": 1797492126,
+      "regions": "[\"BW\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BW",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
+    },
+    {
       "id": "01e256a35cadbc3f3fd069c4ed360fdf9bf0cdd990d0d2cdd85d174c45d195f7",
       "title": "Pflichtfach Informatik . Informatik",
       "url": "https://bildung.rlp.de/informatik/projekte-und-themen/unterricht/pflichtfach",
@@ -352,6 +368,22 @@
       "excluded": 0,
       "match_evidence": "source_text",
       "summary_source": ""
+    },
+    {
+      "id": "16d7fc87970d821fbdb3144dd077306542648b0931d4b676b1b46a33e4f4d461",
+      "title": "Startup Wahlprüfsteine zur Wahl in Bayern",
+      "url": "https://www.bitkom.org/Themen/Startups/Startup-Wahlpruefsteine-zur-Wahl-in-Bayern",
+      "source": "Bitkom e. V.",
+      "summary": "Bayern liegt im Bereich der Unternehmensgründungen und Investitionen in Startups hinter Berlin auf Rang zwei der deutschen Bundesländer. Um diese letzte nationale Lücke zu schließen und auch international ganz vorne mitzuspielen, müssen die regionalen Potenziale, allen voran die enge Anbindung an die Industrie vor Ort, noch besser genutzt werden. Welche Maßnahmen möchte die Bayrische Landespolitik dazu ergreifen?",
+      "published": 1613410505,
+      "collected": 1797492121,
+      "regions": "[\"BY\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BY",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1797492422}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
     },
     {
       "id": "1961c9f04379ecc8363d2f5ebbc704b81cae418d174888da1b8582df12dae167",
@@ -786,6 +818,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "2f07f03e3632cb64e86410c44ee12657dbe037a4ce13f157d7f2ac369f792e8b",
+      "title": "Startup Wahlprüfsteine zur Wahl in Sachsen",
+      "url": "https://www.bitkom.org/Themen/Startups/Startup-Wahlpruefsteine-zur-Wahl-in-Sachsen",
+      "source": "Bitkom e. V.",
+      "summary": "Sachsen ist als Gründungsstandort in den letzten Jahren immer attraktiver geworden. Vor allem Dresden und Leipzig haben sich inzwischen zu zwei wachsenden Startup-Hubs entwickelt, die Gründern neben vergleichsweise noch bezahlbaren Wohnraum auch die Nähe zu guten Universitäten sowie eine gut ausgebaute Infrastruktur bieten. Wir wollten von den Parteien, die nach aktuellen Umfragen eine Chance auf den Einzug ins Parlament haben, wissen, wie sie diese Entwicklung noch weiter vorantreiben wollen. Welche konkreten Maßnahmen planen sie für junge Tech-Unternehmen, falls sie am 1. September gewählt werden?",
+      "published": 1613174559,
+      "collected": 1797826942,
+      "regions": "[\"SN\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: SN",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
+    },
+    {
       "id": "3063eab329a899a2c235656fbc8cb8a6695884d1cb3ee7a27e5114ac9e483f15",
       "title": "Bitkom Fachkräfteprojektion",
       "url": "https://www.bitkom.org/sites/main/files/2024-04/240411Bitkom-Charts-IT-Fachkraftemangel-2040final.pdf",
@@ -1005,6 +1053,22 @@
       "reason": "Regionale Begriffe in Titel oder Feedtext: SL",
       "manual": 0,
       "review": "{\"status\": \"unavailable\", \"checked_at\": 1795772138}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
+      "id": "3a49756958a9c1916efe45e98ee00fc661ccec611acb993a67b72118a98dc1e8",
+      "title": "KMK: Bayern übernimmt Präsidentschaft der Bildungsministerkonferenz",
+      "url": "https://deutsches-schulportal.de/bildungswesen/kultusministerkonferenz-wie-gut-kennen-sie-sich-aus/",
+      "source": "Deutsches Schulportal",
+      "summary": "",
+      "published": 1769068800,
+      "collected": 1797492127,
+      "regions": "[\"BY\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: BY",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1797492422}",
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
@@ -1360,6 +1424,22 @@
       "excluded": 0,
       "match_evidence": "google_exact_query",
       "summary_source": ""
+    },
+    {
+      "id": "488d6e97bfc89f8ee791e0cb7028a1a041e834193e16d0871bcf443924a95971",
+      "title": "Lehrplanüberprüfung: Reduzierung der verpflichtenden Unterrichtsstunden, Ausbau der digitalen Kompetenzen.",
+      "url": "https://www.vietnam.vn/de/ra-soat-chuong-trinh-giam-gio-hoc-bat-buoc-tang-nang-luc-so",
+      "source": "Vietnam.vn",
+      "summary": "Nach der vollständigen Umsetzung in allen Klassen ab dem Schuljahr 2024-2025 wird der Entwurf des Allgemeinen Bildungsprogramms 2018 derzeit überarbeitet und angepasst, wobei einige bemerkenswerte Änderungen in Bezug auf Lernzeit, digitale Kompetenzen, künstliche Intelligenz und Werteerziehung vorgenommen werden.",
+      "published": 1797547426,
+      "collected": 1797826945,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1797827814, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"d7534bcfc8b702d7923506c600f0c4f2f6207a934a7a4c66244b60ab045414ee\", \"complete_article\": false}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": "og:description"
     },
     {
       "id": "4896538293845f5bcdbba4479540f4a5b02672fe65b07668c9941a8d36c9a643",
@@ -1762,6 +1842,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "60020f8bb1cf4595531bd62176d3d99d885a536766d9ef1861d9690721fc05b8",
+      "title": "Wir schlagen vor, Informatik als Pflichtfach einzuführen, mit dem Ziel, eine Generation digitaler Bürger heranzubilden.",
+      "url": "https://www.vietnam.vn/de/de-xuat-tin-hoc-thanh-mon-bat-buoc-huong-toi-the-he-cong-dan-so",
+      "source": "Vietnam.vn",
+      "summary": "GD&TĐ - Gemäß dem Entwurf des überarbeiteten und ergänzten Informatik-Lehrplans wird Informatik auf allen drei Bildungsstufen ein Pflichtfach sein, mit 52 Unterrichtsstunden pro Klasse und Schuljahr.",
+      "published": 1797592557,
+      "collected": 1797826943,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
       "id": "60161ce4b686cd6c3ec21255525b100548a6b6bf03f8bfdcc82460e60c691e97",
       "title": "Informatik als Pflichtfach: Lehrkräftemangel in Rheinland-Pfalz bleibt Herausforderung",
       "url": "https://www.nr-kurier.de/artikel/159474-informatik-als-pflichtfach--lehrkraeftemangel-in-rheinland-pfalz-bleibt-herausforderung",
@@ -2159,6 +2255,22 @@
       "review": "{}",
       "excluded": 0,
       "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "7cadbd8281e11a99596cd6e28574b2c5393149f641eff7527f8b1098c88a47f1",
+      "title": "Study Friends in Bremen: Smartes Tauschgeschäft oder Bankrotterklärung?",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/study-friends-in-bremen-smartes-tauschgeschaeft-oder-bankrotterklaerung-201719899.html",
+      "source": "FAZ",
+      "summary": "Ist es eine Bankrotterklärung oder ein smartes Tauschgeschäft für bessere Bildung? In einigen Stadtteilen Bremens helfen Studenten im Unterricht und entkommen damit der Wohnungsnot.",
+      "published": 1796025600,
+      "collected": 1797492124,
+      "regions": "[\"HB\"]",
+      "reason": "Regionale Begriffe in Titel oder Feedtext: HB",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1797492422}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
       "summary_source": "og:description"
     },
     {
@@ -2674,6 +2786,22 @@
       "summary_source": "og:description"
     },
     {
+      "id": "9c22ff21fc6ab95314eebdb1b3bdf4d347abf18e7c99ce6bd941be1068ad72d5",
+      "title": "Professor Le Anh Vinh erklärt, warum Informatik ein Pflichtfach an Gymnasien sein sollte.",
+      "url": "https://www.vietnam.vn/de/gs-le-anh-vinh-neu-ly-do-nen-bat-buoc-hoc-mon-tin-o-cap-3",
+      "source": "Vietnam.vn",
+      "summary": "(Dan Tri Zeitung) - Neben dem Vorschlag, Informatik und Technologie in der 3. Klasse zu einem separaten Fach auszugliedern, wird vorgeschlagen, Informatik in der Oberstufe zu einem Pflichtfach zu machen.",
+      "published": 1797498441,
+      "collected": 1797826943,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"needs_review\", \"checked_at\": 1797828029, \"method\": \"two_pass_fulltext\", \"prompt_version\": \"focus-v2\", \"text_sha256\": \"d6a186a8f1bc0073cffca89b5f4167889c3f29fe8b4ffc9eb240ad539eb733d1\", \"complete_article\": false}",
+      "excluded": 0,
+      "match_evidence": "source_variant",
+      "summary_source": "og:description"
+    },
+    {
       "id": "9dc20b50b7d4b27a8691113eaac54cb4bbf5c784a870486204fabd3785973d54",
       "title": "Unterrichtsorganisation . Informatik",
       "url": "https://bildung.rlp.de/informatik/projekte-und-themen/ips/unterrichtsorganisation",
@@ -2959,6 +3087,22 @@
       "review": "{\"status\": \"verified\", \"checked_at\": 1793715196, \"method\": \"fulltext_review\", \"text_sha256\": \"0fa96a419c0c78587dcd707636e1dc3988eee6bcd52737e8fc1e508d953b3879\", \"complete_article\": true}",
       "excluded": 0,
       "match_evidence": "source_text",
+      "summary_source": "og:description"
+    },
+    {
+      "id": "aca42eeecd3503efd10ae08211845689b7db27427dcf2997b1e697bb4c033776",
+      "title": "Startups: Frauen, bewerbt euch!",
+      "url": "https://www.bitkom.org/Presse/Presseinformation/Startups-Frauen-bewerbt-euch.html",
+      "source": "Bitkom e. V.",
+      "summary": "Presseinformation Aktuell ist nur jeder vierte Startup-Beschäftigte eine Frau | Große Mehrheit der Startups bemüht sich um mehr Bewerberinnen | Gründerinnen sagen: Frauen haben es in der Tech-Szene grundsätzlich schwer",
+      "published": 1549918446,
+      "collected": 1797492121,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
       "summary_source": "og:description"
     },
     {
@@ -3586,6 +3730,22 @@
       "summary_source": ""
     },
     {
+      "id": "d43d0b132c663e9a126ce8759790857c9ab281b0916e000f4fc97b48368c39e8",
+      "title": "Wie stehen Lehrkräfte zur Digitalisierung der Schulen?",
+      "url": "https://www.bitkom.org/sites/main/files/2026-08/bitkom-praesentation-pk-lehrkraefte.pdf",
+      "source": "Bitkom e. V.",
+      "summary": "",
+      "published": 1785913200,
+      "collected": 1797826942,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1797830319}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "d4f0322ae23afc8d95ea7fea5fddcdc7fa5cb77b7ffa4335561a6f17eb352c64",
       "title": "„Wichtig für unsere Gesellschaft – das Arbeitsleben und das kulturelle Miteinander“",
       "url": "https://www.welt.de/regionales/hamburg/article253205922/Informatik-an-der-Schule-Wichtig-fuer-unsere-Gesellschaft-das-Arbeitsleben-und-das-kulturelle-Miteinander.html",
@@ -4162,6 +4322,22 @@
       "summary_source": ""
     },
     {
+      "id": "eee80bc379ce340aea34a543a19b62a7b39a9b900d72e4cf974777292d2090a1",
+      "title": "Paper",
+      "url": "https://www.stifterverband.org/focus-topic-type/paper",
+      "source": "Stifterverband",
+      "summary": "",
+      "published": 1778786196,
+      "collected": 1797492121,
+      "regions": "[\"UNK\"]",
+      "reason": "Keine eindeutigen regionalen Merkmale; Prüfung empfohlen",
+      "manual": 0,
+      "review": "{\"status\": \"unavailable\", \"checked_at\": 1797492422}",
+      "excluded": 0,
+      "match_evidence": "google_exact_query",
+      "summary_source": ""
+    },
+    {
       "id": "f252e81b1b239d727f9ae976560e200e5a4b3f028c0dfb4632864d8b8b1c1bb3",
       "title": "IT-Fachkräftemangel hat sich in den letzten drei Jahren halbiert | Presseinformation",
       "url": "https://www.bitkom.org/Presse/Presseinformation/IT-Fachkraeftemangel-in-den-letzten-drei-Jahren-halbiert",
@@ -4402,5 +4578,5 @@
       "summary_source": "og:description"
     }
   ],
-  "last_success": "2026-12-16T19:05:42+00:00"
+  "last_success": "2026-12-21T04:22:34+00:00"
 }
